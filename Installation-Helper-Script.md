@@ -14,7 +14,7 @@ With this guide and my script you can install latest official builds.
 
 <br />
 
-**Current script version:** v3.8.2
+**Current script version:** v3.9.0
 
 ## Install 'Installation Helper Script'
 
