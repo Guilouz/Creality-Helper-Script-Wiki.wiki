@@ -1,3 +1,6 @@
+**11/12/2023**
+- Updated script to v3.9.0 to add Fix for Reboot/Shutdown functions in Fluidd/Mainsail.
+
 **30/11/2023 #2**
 - Updated script to v3.8.2 to improve ip address retrieving and minor fixes.
 
