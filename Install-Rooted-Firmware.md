@@ -45,7 +45,7 @@ This guide explain how to install firmware and enable Root access.
 
 - When you are on the home screen, you can remove the USB drive.
 
-- Follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-Factory-Settings) section to restore default settings.
+- Follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section to restore default settings.
 
 <br />
 
