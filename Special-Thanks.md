@@ -13,4 +13,5 @@ Special Thanks to:
 - [Quinn Damerell](https://github.com/QuinnDamerell) for OctoEverywhere.
 - [Kenneth Jiang](https://github.com/kennethjiang) for Obico.
 - [mulder999](https://github.com/mulder999) for M191 macro.
+- [caffeineflo](https://github.com/caffeineflo) for fix for Reboot function.
 - Colt45RPM from Discord for KAMP testing.
