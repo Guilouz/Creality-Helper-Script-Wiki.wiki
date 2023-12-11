@@ -1,4 +1,4 @@
-![Sans titre-1 copie](https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/106e5797-dc95-46ad-9caf-3a1e452c5ce0)
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Home/logo.png">
 
 ## Informations
 > **• [About](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki)** <br />
