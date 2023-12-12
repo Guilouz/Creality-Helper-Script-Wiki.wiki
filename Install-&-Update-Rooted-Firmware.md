@@ -27,7 +27,7 @@ This guide explain how to install firmware and enable Root access.
 
 <br />
 
-## Installation
+## Installation & Update
 
 - You need USB drive formatted in FAT32 with 4096 allocation size (or exFAT on some USB drives).
 
