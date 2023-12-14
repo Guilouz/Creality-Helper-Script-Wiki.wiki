@@ -95,7 +95,7 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
 - **Install & Remove `Klipper Adaptive Meshing & Purging` (modified build for K1 Series) - More info in [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP) section)**
   - Klipper Adaptive Meshing & Purging is an extension that allows you to generate a mesh only in the area you really need it: where you print!
 
-- **Install & Remove 'Hostname Service file` - More info in [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname) section**
+- **Install & Remove `Hostname Service file` - More info in [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname) section**
   - Allows you to change the hostname of the machine (firmwares < 1.3.2.8)
 
 - **Install & Remove `Klipper Gcode Shell Command` (official build)**
@@ -114,7 +114,7 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
   - Allows to control fans during nozzle cleaning.
 
 - **Install & Remove `Camera settings Control files` - More info in [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control) section**
-  - Allows to install macros needed to control camera setting.
+  - Allows to install macros needed to control camera settings.
 
 - **Backup & restore `Klipper configuration files`**
   - Allows to backup and restore a saved backup of the Klipper configuration folder.
