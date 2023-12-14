@@ -90,7 +90,7 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
   - Entware is a software repository for devices which use the Linux kernel. It allows packages to be added to your printer to perform new tasks or provide other functionality than what it was marketed for, or simply to perform those functions better.
 
 - **Install & Remove `Mobileraker Companion` (modified build for K1 Series) - More info here: [Github](https://github.com/Clon1998/mobileraker_companion#how-it-works)**
-  - Companion for Mobileraker phone App, enabling push notification for Klipper using Moonraker.
+  - Mobileraker Companion allows to push notification for Klipper using Moonraker for Mobileraker phone App.
 
 - **Install & Remove `Klipper Adaptive Meshing & Purging` (modified build for K1 Series) - More info in [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP) section)**
   - Klipper Adaptive Meshing & Purging is an extension that allows you to generate a mesh only in the area you really need it: where you print!
