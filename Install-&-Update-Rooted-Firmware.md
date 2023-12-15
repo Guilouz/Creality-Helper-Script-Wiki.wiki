@@ -10,16 +10,6 @@ This guide explain how to install firmware and enable Root access.
 
   - [1.3.2.20 (Google Drive)](https://drive.google.com/file/d/1mF6DnCHkyZdrIkQ2ulALZ4DfufMfyjOo/view?usp=drive_link) / ([Changelog](https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Changelogs/Changelog_1.3.2.20.txt))
 
-**Official but untested Rooted Firmwares for Creality K1 Series:**
-
-  - ~~1.3.2.14 (Provided by Creality. Not yet published, use at your own risk!)~~
-
-  - ~~1.3.2.15 (Provided by Creality. Not yet published, use at your own risk!)~~
-
-  - ~~1.3.2.17 (Provided by Creality. Not yet published, use at your own risk!)~~
-
-  - ~~1.3.2.18 (Provided by Creality. Not yet published, use at your own risk!)~~
-
 <br />
 
 > [!NOTE]
