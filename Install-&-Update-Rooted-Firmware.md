@@ -2,7 +2,7 @@ This guide explain how to install firmware and enable Root access.
 
 ## Download Links
 
-**Official Rooted Firmwares for Creality K1 Series:**
+**Official Firmwares for Creality K1 Series:**
 
   - [1.3.2.1 (Google Drive)](https://drive.google.com/file/d/1-hD7gfqsY3cuEoSbo1h7D2EJTM5Njihk/view?usp=share_link) / [1.3.2.1 (Creality Github)](https://github.com/CrealityOfficial/K1_Series_Klipper/releases/download/V1.3.2.20/CR4CU220812S11_ota_img_V1.3.2.20.img) / ([Changelog](https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Changelogs/Changelog_1.3.2.1.txt))
 
