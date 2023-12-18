@@ -187,7 +187,7 @@ It's possible to trigger the back fan depending on the chamber temperature and t
 
   This macros allow to use `Exhaust fan` function in OrcaSlicer with **M106 P3 Sxx** command:
 
-  <img width="600" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Fans-Control/FM106.png">
+  <img width="600" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Fans-Control/M106.png">
 
 
 - Then, click on `SAVE & RESTART` button in the top right corner.
