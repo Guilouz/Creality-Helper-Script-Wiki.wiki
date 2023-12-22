@@ -78,7 +78,6 @@ More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive
     {% if 'EXTRUDER_TEMP' in params|upper and (params.EXTRUDER_TEMP|float) %}
     {% set extruder_temp = params.EXTRUDER_TEMP %}
     {% endif %}
-  
     {% if printer['gcode_macro START_PRINT'].prepare|int == 0 %}
       {action_respond_info("not prepare.\n")}
       PRINT_PREPARE_CLEAR
@@ -96,7 +95,7 @@ More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive
     LINE_PURGE
   ```
 
-  <u>Note:</u> In case you don't define acceleration values in your slicer, it's necessary to add this command under the line `_LINE_PURGE` to load the default acceleration from the `printer.cfg` file:
+  <u>Note:</u> In case you don't define acceleration values in your slicer, it's necessary to add this command under the line `LINE_PURGE` to load the default acceleration from the `printer.cfg` file:
 
   ```
   SET_VELOCITY_LIMIT ACCEL={printer.configfile.settings.printer.max_accel}
