@@ -8,10 +8,12 @@ This guide explain how to install firmware and enable Root access.
 
   - [1.3.2.20 (Google Drive)](https://drive.google.com/file/d/1mF6DnCHkyZdrIkQ2ulALZ4DfufMfyjOo/view?usp=drive_link) / ([Changelog](https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Changelogs/Changelog_1.3.2.20.txt))
 
+  - [1.3.2.31 (Google Drive)](https://drive.google.com/file/d/1xMQhyEXoyxa391CLC5SOxUdxoA-4mFzV/view?usp=drive_link) / ([Changelog](https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Changelogs/Changelog_1.3.2.31.txt))
+
 <br />
 
 > [!NOTE]
-> Firmwares works on K1 and K1 Max, the detection of the correct printer being carried out by the firmware.
+> Firmwares works on K1, K1C and K1 Max, the detection of the correct printer being carried out by the firmware.
 
 <br />
 
