@@ -1,3 +1,6 @@
+**28/12/2023**
+- Added new 1.3.2.31 official firmware.
+
 **11/12/2023**
 - Updated script to v3.9.0 to add Fix for Reboot/Shutdown functions in Fluidd/Mainsail.
 
