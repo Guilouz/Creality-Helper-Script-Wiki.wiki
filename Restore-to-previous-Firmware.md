@@ -12,6 +12,11 @@ You can easily restore current Firmware to a previous Firmware.
 
 <br />
 
+> [!NOTE]
+> Firmwares works on K1, K1C and K1 Max, the detection of the correct printer being carried out by the firmware.
+
+<br />
+
 ## Restoration
 
 - You need USB drive formatted in FAT32.
