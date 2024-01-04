@@ -2,7 +2,7 @@ On an extruder, the rotation_distance is the amount of distance the filament tra
 
 ## Procedure
 
-- Remove PTFE tube from the Hotend for the measure.
+- Remove PTFE tube from the Extruder for the measure.
 
 - Heat the Hotend to an appropriate temperature and insert filament in it.
 
