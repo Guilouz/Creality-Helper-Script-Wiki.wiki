@@ -14,4 +14,7 @@ Special Thanks to:
 - [Kenneth Jiang](https://github.com/kennethjiang) for Obico.
 - [mulder999](https://github.com/mulder999) for M191 macro.
 - [caffeineflo](https://github.com/caffeineflo) for fix for Reboot function.
-- Colt45RPM from Discord for KAMP testing.
+- [ballaswag](https://github.com/ballaswag) for GuppyScreen, Shapers Calibrations macros and fix with curl.
+- [Frix-x](https://github.com/Frix-x) for EXCITATE_AXIS_AT_FREQ macro.
+- [d3dorsett](https://github.com/d3dorsett) for fix for 504 Gateway Timeout error.
+- Colt45RPM, NeverUsedID, DigitalPanhandler and Bertrand Zufferey for beta testing.
