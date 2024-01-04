@@ -4,17 +4,15 @@ With this guide and my script you can install latest official builds.
 
 <br />
 
-> [!NOTE]
-> **This procedure must be repeated if you restore the printer to default settings or if you update the firmware.**
-
-<br />
-
 > [!WARNING]
 > **ONLY USE THIS SCRIPT WITH FIRMWARE 1.3.2.1 AND ABOVE!**
 
+> [!NOTE]
+> **ONLY USE THIS SCRIPT WITH SETTINGS RESET TO FACTORY SETTINGS! See: [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section.**
+
 <br />
 
-**Current script version:** v3.9.0
+**Current script version:** v3.9.1
 
 ## Install 'Installation Helper Script'
 
