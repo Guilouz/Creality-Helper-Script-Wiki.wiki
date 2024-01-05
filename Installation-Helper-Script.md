@@ -8,7 +8,8 @@ With this guide and my script you can install latest official builds and many ot
 > **ONLY USE THIS SCRIPT WITH FIRMWARE 1.3.2.1 AND ABOVE!**
 
 > [!NOTE]
-> **Please restore firmware to factory settings before using script to avoid issue. See: [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section.**
+> **Please restore firmware to factory settings before using script to avoid issue.**<br />
+> See: [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section.
 
 <br />
 
