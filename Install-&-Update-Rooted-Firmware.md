@@ -41,6 +41,11 @@ This guide explain how to install firmware and enable Root access.
 
 ## Enable Root access
 
+> [!NOTE]
+> **Root access must be re-enabled if you restore the printer to factory settings.**
+
+<br />
+
 - On the screen UI, go to `Settings` -> `Root account information`:
 
   <img width="600" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Install-Rooted-Firmware/01.png">
@@ -57,10 +62,5 @@ This guide explain how to install firmware and enable Root access.
 
   - User: `root`
   - Password: `creality_2023`
-
-<br />
-
-> [!NOTE]
-> **Root access must be re-enabled if you restore the printer to default settings.**
 
 <br />
