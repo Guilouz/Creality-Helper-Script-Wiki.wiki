@@ -57,7 +57,7 @@ This can be useful if you have made modifications to the printer (BLTouch etc...
 
 - If you leave the USB drive inserted the Startup Self Check will still be ignored even after reboot.
 
-- If you no longer want to have the USB drive inserted (until the next factory reset), connect via SSH and enter this command:
+- If you no longer want to have the USB drive inserted (until the next factory reset), connect via SSH (guide is available [here](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)) and enter this command:
 
   ```
   sed -i 's/"self_test_sw":1/"self_test_sw":0/' /usr/data/creality/userdata/config/system_config.json
