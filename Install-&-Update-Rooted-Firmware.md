@@ -45,7 +45,7 @@ This guide explain how to install firmware and enable Root access.
 
 This can be useful if you have made modifications to the printer (BLTouch etc...) and you can no longer perform the Startup Self Check.
 
-- Download this file: [debugmode_JumpSelftest](https://github.com/Guilouz/Creality-K1-and-K1-Max/raw/main/Scripts/files/fixes/debugmode_JumpSelftest)
+- Download and unzip this file: [debugmode_JumpSelftest.zip](https://github.com/Guilouz/Creality-K1-and-K1-Max/raw/main/Scripts/files/fixes/debugmode_JumpSelftest.zip)
 
 - Insert USB drive in your computer.
 
