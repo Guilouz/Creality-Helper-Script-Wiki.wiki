@@ -38,6 +38,7 @@
   - Added firmware version in System Menu
   - Added new Tools Menu to restart Moonraker, Nginx and Klipper services and to restore a previous firmware
   - Fixed 504 Gateway Timeout error when sending large file to Moonraker
+  - Fixed Entware installation for Ukrainians (original script is hosted in Russia)
   - Reworked script code
   - Minor fixes
   
