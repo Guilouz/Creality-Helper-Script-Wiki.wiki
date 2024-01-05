@@ -19,6 +19,9 @@ You can easily restore current Firmware to a previous Firmware.
 
 ## Restoration
 
+> [!NOTE]
+> This can also be done from the Helper Script in the `Tools Menu`.
+
 - Insert USB drive in your computer.
 
 - You need to format it in FAT32 with 4096 allocation size (or exFAT on some USB drives).
