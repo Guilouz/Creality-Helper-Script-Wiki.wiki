@@ -4,7 +4,8 @@ This process installs a version of Timelapse compatible with K1 Series.
 
 <br />
 
-**<u>Note:</u> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> [!NOTE]
+> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
 
 <br />
 
@@ -14,7 +15,7 @@ This process installs a version of Timelapse compatible with K1 Series.
 
 - In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Moonraker Timelapse`:
 
-  <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Installation-Helper-Script.png">
+  <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
 <br />
 
