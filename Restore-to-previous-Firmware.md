@@ -19,7 +19,9 @@ You can easily restore current Firmware to a previous Firmware.
 
 ## Restoration
 
-- You need USB drive formatted in FAT32.
+- Insert USB drive in your computer.
+
+- You need to format it in FAT32 with 4096 allocation size (or exFAT on some USB drives).
 
 - Copy the desired `.img` firmware file you want to restore to the root of your USB drive and remove it from your computer.
 
