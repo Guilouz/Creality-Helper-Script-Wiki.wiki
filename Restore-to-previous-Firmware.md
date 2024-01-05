@@ -25,8 +25,8 @@ You can easily restore current Firmware to a previous Firmware.
 
 - Copy the desired `.img` firmware file you want to restore to the root of your USB drive and remove it from your computer.
 
-  > [!WARNING]
-  > **Make sure there is no other file present on the USB drive except the firmware file.**
+> [!WARNING]
+> **Make sure there is no other file present on the USB drive except the firmware file.**
 
 - Turn on the printer.
 
