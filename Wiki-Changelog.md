@@ -1,3 +1,48 @@
+**05/01/2024**
+> [!WARNING]
+> **Please restore firmware to factory settings before using this script version to avoid conflicts.** <br />
+> See: [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section.
+
+- Updated script to v4.0.0 with automations, it's no longer necessary to make manual changes (or very few):
+  - Fluidd: 
+    - Configurations for Update Manager are automatically enabled/disabled in moonraker.conf file when installing/removing
+  - Mainsail:
+    - Configurations for Update Manager are automatically enabled/disabled in moonraker.conf file when installing/removing
+  - KAMP:
+    - Include in printer.cfg file is automatically added/removed when installing/removing
+    - Configurations for Update Manager are automatically enabled/disabled in moonraker.conf file when installing/removing
+    - Object processing is automatically enabled/disabled in moonraker.conf file when installing/removing
+    - Macros are automatically added/removed in Helper-Script folder when installing/removing
+    Needed to use latest KAMP version.
+  - Buzzer Support:
+    - Macros are automatically added/removed in Helper-Script folder when installing/removing
+  - Nozzle Cleaning Fan Control:
+    - Configurations are automatically added/removed in Helper-Script folder when installing/removing
+  - Moonraker Timelapse:
+    - Include in printer.cfg file is automatically added/removed when installing/removing
+    - Configurations are automatically enabled/disabled in moonraker.conf file when installing/removing
+    - Macros are automatically added/removed in Helper-Script folder when installing/removing
+  - Camera Settings Control:
+    - Include in printer.cfg file is automatically added/removed when installing/removing
+    - Macros are automatically added/removed in Helper-Script folder when installing/removing
+  - Replaced wget by curl to avoid TLS error from peer
+  - Added support to install and remove Guppy Screen and possibility to update it from Web Interface
+  - Added support to install and remove Usefull macros
+  - Added support to install and remove Fans Control macros
+  - Added support to install and remove Save Z-Offset Macros
+  - Added support to install and remove Screws Tilt Adjust Support
+  - Added support for Improved Shapers Calibrations to allow to run Input Shaper Calibration & Belts Shaper Calibration and generate PNG Graphs
+  - Added support to install Creality Dynamic Logo for Fluidd
+  - Added description for all installable items
+  - Added firmware version in System Menu
+  - Added new Tools Menu to restart Moonraker, Nginx and Klipper services and to restore a previous firmware
+  - Fixed 504 Gateway Timeout error when sending large file to Moonraker
+  - Reworked script code
+  - Minor fixes
+  
+> [!NOTE]
+>To use these automations, make sure you have the latest moonraker.conf file in your printer configuration folder (it's automatically downloaded when installing Moonraker and Nginx): [here](https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/files/moonraker/moonraker.conf)
+
 **28/12/2023**
 - Added new 1.3.2.31 official firmware.
 
