@@ -19,7 +19,9 @@ This guide explain how to install firmware and enable Root access.
 
 ## Installation & Update
 
-- You need USB drive formatted in FAT32 with 4096 allocation size (or exFAT on some USB drives).
+- Insert USB drive in your computer.
+
+- You need to format it in FAT32 with 4096 allocation size (or exFAT on some USB drives).
 
 - Copy the desired `.img` firmware file to the root of your USB drive and remove it from your computer.
 
@@ -36,6 +38,30 @@ This guide explain how to install firmware and enable Root access.
 - When you are on the home screen, you can remove the USB drive.
 
 - Follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section to restore default settings.
+
+<br />
+
+## Skip the Startup Self Check
+
+This can be useful if you have made modifications to the printer (BLTouch etc...) and you can no longer perform the Startup Self Check.
+
+- Download this file: [debugmode_JumpSelftest](https://github.com/Guilouz/Creality-K1-and-K1-Max/raw/main/Scripts/files/fixes/debugmode_JumpSelftest)
+
+- Insert USB drive in your computer.
+
+- Copy the `debugmode_JumpSelftest` file to the root of your USB drive and remove it from your computer.
+
+- Plug USB drive on the front of the printer and turn it on.
+
+- At startup, Startup Self Check will be skipped.
+
+- If you leave the USB drive inserted the Startup Self Check will still be ignored even after reboot.
+
+- If you no longer want to have the USB drive inserted (until the next factory reset), connect via SSH and enter this command:
+
+  ```
+  sed -i 's/"self_test_sw":1/"self_test_sw":0/' /usr/data/creality/userdata/config/system_config.json
+  ```
 
 <br />
 
