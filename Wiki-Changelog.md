@@ -3,6 +3,7 @@
 > **Please restore firmware to factory settings before using this script version to avoid conflicts.** <br />
 > See: [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section.
 
+- Updated many sections in Wiki for the new script version.
 - Updated script to v4.0.0 with automations, it's no longer necessary to make manual changes (or very few):
   - Fluidd: 
     - Configurations for Update Manager are automatically enabled/disabled in moonraker.conf file when installing/removing
