@@ -13,7 +13,7 @@ With this guide and my script you can install latest official builds and many ot
 
 <br />
 
-**Current script version:** v3.9.1
+**Current script version:** v4.0.0
 
 ## Install 'Installation Helper Script'
 
@@ -39,66 +39,89 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
   cd && sh ./installer.sh
   ```
 
-- You can now select what you want to install or remove by typing your choice and validate with Enter keyboard button:
-
-  <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Installation-Helper-Script.png">
-
 <br />
 
-- In case you get this kind of error while installing some packages:
+## Install Menu
 
-  ```
-  Connecting to github.com (20.248.137.48:443)
-  wget: TLS error from peer (alert code 80): 80
-  wget: error getting response: Connection reset by peer
-  Download failed. Exit code: 1
-  ```
-  
-  - Install Entware by following this [Install Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-Entware) section.
+This menu allows you to install various useful features:
 
-  - Once installed, in SSH command prompt, enter this command:
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
-    ```
-    opkg install wget-ssl
-    ```
-
-<br />
-
-## Features
-
-- **Install & Remove `Moonraker and Nginx` (official build)**
+- **`Moonraker and Nginx` (official build)**
   - Moonraker is a Python 3 based web server that exposes APIs with which client applications may use to interact with Klipper firmware.
 
-- **Install & Remove `Fluidd` on port 4408 (official build)**
+- **`Fluidd` on port 4408 (official build)**
   - Fluidd is a free and open-source Klipper web interface for managing your 3d printer.
 
-- **Install & Remove `Mainsail` on port 4409 (official build)**
+- **`Mainsail` on port 4409 (official build)**
   - Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.
 
-- **Install & Remove `OctoEverywhere` - More info here: [Github](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere)**
-  - Cloud empower your Klipper printers with free, private, and unlimited remote access to your full web control portal from anywhere!
-
-- **Install & Remove `Obico` - More info here: [Github](https://github.com/TheSpaghettiDetective/moonraker-obico)**
-  - Obico is a Moonraker plugin that allows you to monitor and control your 3D printer from anywhere.
-
-- **Install & Remove `Moonraker Timelapse` (modified build for K1 Series)**
-  - A 3rd party Moonraker component to create timelapse of 3D prints.
-
-- **Install & Remove `Entware` - More info in [Install Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-Entware) section**
-
+- **`Entware` - More info in [Install Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-Entware) section**
   - Entware is a software repository for devices which use the Linux kernel. It allows packages to be added to your printer to perform new tasks or provide other functionality than what it was marketed for, or simply to perform those functions better.
 
-- **Install & Remove `Mobileraker Companion` (modified build for K1 Series) - More info here: [Github](https://github.com/Clon1998/mobileraker_companion#how-it-works)**
+- **`Klipper Gcode Shell Command` (official build)**
+  - Allows execute linux commands or even scripts from within Klipper with custom commands defined in your configuration files.
+
+- **`Hostname Service` - More info in [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname) section**
+  - Allows you to change the hostname of the machine (firmwares < 1.3.2.20)
+
+- **`Fix for Reboot/Shutdown functions`**
+  - Allows the Reboot and Shutdown buttons to work on the Fluidd or Mainsail Web interface.
+
+- **`Klipper Adaptive Meshing & Purging` (modified build for K1 Series) - More info in [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP) section)**
+  - Klipper Adaptive Meshing & Purging is an extension that allows you to generate a mesh only in the area you really need it.
+
+- **`Buzzer Support` - More info in [Use Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Motherboard-Buzzer) section**
+  - Allows sounds to be played using the motherboard buzzer.
+
+- **`Nozzle Cleaning Fan Control` - More info in [Improve Fans Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control) section**
+  - Allows to control fans during nozzle cleaning.
+
+- **`Fans Control Macros`**
+  - Allows to control Chamber and Motherboard fans with slicers.
+
+- **`Improved Shapers Calibrations`**
+  - Allows to calibrate Input Shaper, Belts Tension and Generate Graphs.
+
+- **`Usefull Macros`**
+  - Allows to install usefull macros like Bed Leveling and PID.
+
+- **`Save Z-Offset Macros`**
+  - Allows the Z-Offset to be automatically saved and loaded.
+
+- **`Screws Tilt Adjust Support`**
+  - Allows to add support for Screws Tilt Adjust functionality.
+
+- **I`Moonraker Timelapse` (modified build for K1 Series)**
+  - A 3rd party Moonraker component to create timelapse of 3D prints.
+
+- **`Camera settings Control` - More info in [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control) section**
+  - Allows to install macros needed to control camera settings.
+
+- **`OctoEverywhere` - More info here: [Github](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere)**
+  - Cloud empower your Klipper printers with free, private, and unlimited remote access to your full web control portal from anywhere!
+
+- **`Obico` - More info here: [Github](https://github.com/TheSpaghettiDetective/moonraker-obico)**
+  - Obico is a Moonraker plugin that allows you to monitor and control your 3D printer from anywhere.
+
+- **`Mobileraker Companion` (modified build for K1 Series) - More info here: [Github](https://github.com/Clon1998/mobileraker_companion#how-it-works)**
   - Mobileraker Companion allows to push notification for Klipper using Moonraker for Mobileraker phone App.
 
-- **Install & Remove `Klipper Adaptive Meshing & Purging` (modified build for K1 Series) - More info in [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP) section)**
-  - Klipper Adaptive Meshing & Purging is an extension that allows you to generate a mesh only in the area you really need it: where you print!
+<br />
 
-- **Install & Remove `Hostname Service file` - More info in [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname) section**
-  - Allows you to change the hostname of the machine (firmwares < 1.3.2.8)
+## Remove Menu
 
-- **Install & Remove `Klipper Gcode Shell Command` (official build)**
-  - Allows execute linux commands or even scripts from within Klipper with custom commands defined in your printer.cfg.
+This menu allows you to remove installed features:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Remove_Menu.png">
+
+<br />
+
+## Customize Menu
+
+This menu allows you to customize your printer:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Customize_Menu.png">
 
 - **Install & Remove `Custom Boot Display`**
   - To install a custom Creality-themed boot display.
@@ -106,19 +129,40 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
 - **Remove & Restore `Creality Web Interface`**
   - To remove Creality Web Interface and replace it with Fluidd or Mainsail on port 80.
 
-- **Install & Remove `Buzzer Support files` - More info in [Use Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Motherboard-Buzzer) section**
-  - Allows to use motherboard buzzer.
+- **Install & Remove `Guppy Screen`**
+  - Guppy Screen is a touch UI for Klipper using APIs exposed by Moonraker. It replace Creality touch UI.
 
-- **Install & Remove `Nozzle Cleaning Fan Control files` - More info in [Improve Fans Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control) section**
-  - Allows to control fans during nozzle cleaning.
+- **Install `Creality Dynamic Logo for Fluidd`**
+  - Allows to have the dynamic Creality logo on the Fluidd Web interface.
 
-- **Install & Remove `Camera settings Control files` - More info in [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control) section**
-  - Allows to install macros needed to control camera settings.
+<br />
 
-- **Backup & restore `Klipper configuration files`**
-  - Allows to backup and restore a saved backup of the Klipper configuration folder.
+## Backup & Restore Menu
 
-- **Reload `Moonraker and Nginx`**
-  - To reload Moonraker and Nginx services if needed.
+This menu allows you to backup and restore your configuration files:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Backup_Restore_Menu.png">
+
+<br />
+
+## Tools Menu
+
+This menu allows you to perform different actions:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Tools_Menu.png">
+
+## Informations Menu
+
+This menu allows you to know what is installed or not on the printer:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Informations_Menu.png">
+
+<br />
+
+## System Menu
+
+This menu allows you to have different information about the printer:
+
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/System_Menu.png">
 
 <br />
