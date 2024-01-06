@@ -6,7 +6,7 @@ Here you can fin useful macros can be used. Copy them in `gcode_macro.cfg` file.
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Usefull Macros`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Usefull Macros`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
