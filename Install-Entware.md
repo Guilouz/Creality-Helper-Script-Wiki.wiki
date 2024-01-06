@@ -13,7 +13,7 @@ Installing Entware allows packages to be added to your printer to perform new ta
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Entware`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Entware`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
