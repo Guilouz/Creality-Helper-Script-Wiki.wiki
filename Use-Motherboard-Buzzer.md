@@ -11,7 +11,7 @@ It's possible to use the buzzer integrated into the motherboard to play a sound 
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Buzzer Support`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Buzzer Support`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
