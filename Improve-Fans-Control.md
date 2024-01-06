@@ -3,7 +3,7 @@ Here you can find different tips to improve fans control.
 <br />
 
 > [!NOTE]
-> **This procedures must be repeated if you update the firmware or if you restore the printer to default settings.**
+> **This procedure must be repeated after restoring the printer to factory settings.**
 
 <br />
 
