@@ -52,7 +52,7 @@ It's possible to trigger the back fan depending on the chamber temperature and t
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Fans Control Macros`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Fans Control Macros`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
@@ -85,7 +85,7 @@ It's possible to control hotend and side fans during nozzle cleaning process. Th
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Nozzle Cleaning Fan Control`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Nozzle Cleaning Fan Control`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
