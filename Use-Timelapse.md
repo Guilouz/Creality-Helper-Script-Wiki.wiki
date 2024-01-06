@@ -5,7 +5,7 @@ This process installs a version of Timelapse compatible with K1 Series.
 <br />
 
 > [!NOTE]
-> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.
 
 <br />
 
