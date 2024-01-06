@@ -8,7 +8,7 @@ The resonance test is performed on the Y axis and the same result is also applie
 <br />
 
 > [!NOTE]
-> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> **This procedure must be repeated after restoring the printer to factory settings.**
 
 <br />
 
