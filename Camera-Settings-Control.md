@@ -11,7 +11,7 @@ It's possible to control camera settings with macros.
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Camera Settings Control`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Camera Settings Control`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
