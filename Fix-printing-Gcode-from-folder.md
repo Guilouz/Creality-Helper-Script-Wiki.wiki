@@ -5,7 +5,7 @@ This returns **_code:"key514", "msg":"Malformed command args..._** error.
 <br />
 
 > [!NOTE]
-> **This procedure must be repeated if you restore the printer to default settings or if you update the firmware.**
+> **This procedure must be repeated after restoring the printer to factory settings or if you update the firmware.**
 
 <br />
 
