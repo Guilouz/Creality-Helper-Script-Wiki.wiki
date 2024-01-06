@@ -5,7 +5,7 @@ Installing Entware allows packages to be added to your printer to perform new ta
 <br />
 
 > [!NOTE]
-> **This procedure must be repeated if you update the firmware.**
+> **This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
 
 <br />
 
