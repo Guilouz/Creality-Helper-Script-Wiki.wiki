@@ -7,7 +7,7 @@ Only make these changes if you are experiencing stability issues with your print
 <br />
 
 > [!NOTE]
-> **This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> **This procedure must be repeated if you update the firmware or after restoring the printer to factory settings.**
 
 <br />
 
