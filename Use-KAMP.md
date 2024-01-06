@@ -9,7 +9,7 @@ More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive
 <br />
 
 > [!NOTE]
-> This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> **This procedure must be repeated after restoring the printer to factory settings.**
 
 <br />
 
