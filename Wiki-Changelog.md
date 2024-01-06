@@ -1,6 +1,6 @@
 **06/01/2024**
 - Added new 1.3.3.3 official firmware.
-- Updated script to v4.0.1 to fix Creality Web Interface removal.
+- Updated script to v4.0.2 to fix Creality Web Interface removal.
 
 **05/01/2024**
 > [!WARNING]
