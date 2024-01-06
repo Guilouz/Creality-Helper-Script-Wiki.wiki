@@ -3,7 +3,7 @@ It's possible to control camera settings with macros.
 <br />
 
 > [!NOTE]
-> **This procedure must be repeated if you update the firmware or if you restore the printer to default settings.**
+> **This procedure must be repeated after restoring the printer to factory settings.**
 
 <br />
 
