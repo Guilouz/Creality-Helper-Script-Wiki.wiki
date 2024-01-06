@@ -3,7 +3,7 @@ The best way to reset the printer to its factory settings is to use the reset fu
 > [!WARNING]
 > **To reset to factory settings Creality Web Server must be active.**<br />
 > - Make sure Creality Web Interface is restored if you have removed it with the Installation Helper Script.<br />
-> - Make sure Guppy Screen is removed if you have installed it.
+> - Make sure Guppy Screen is removed if you have installed it with the Installation Helper Script.
 
 ## Usage
 
@@ -16,6 +16,8 @@ The best way to reset the printer to its factory settings is to use the reset fu
 - Make sure your printer is turned on and connected to your local network.
 
 - Make sure the Creality Web Interface is restored if you have removed it with the Installation Helper Script.
+
+- Make sure Guppy Screen is removed if you have installed it with the Installation Helper Script.
 
 - Enter your printer's IP address and click the `Reset` button to restore your printer to factory settings.
 
