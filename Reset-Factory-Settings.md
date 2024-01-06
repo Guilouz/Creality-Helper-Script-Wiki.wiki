@@ -1,5 +1,10 @@
 The best way to reset the printer to its factory settings is to use the reset function via the WebSocket connection.
 
+> [!WARNING]
+> **To reset to factory settings Creality Web Server must be active.**<br />
+> - Make sure Creality Web Interface is restored if you have removed it with the Installation Helper Script.<br />
+> - Make sure Guppy Screen is removed if you have installed it.
+
 ## Usage
 
 - Download and unzip this file: [Creality_K1_Reset_Utility.zip](https://github.com/Guilouz/Creality-K1-and-K1-Max/raw/main/Scripts/Creality_K1_Reset_Utility.zip)
