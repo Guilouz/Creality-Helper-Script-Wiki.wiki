@@ -1,3 +1,6 @@
+**06/01/2024**
+- Added new 1.3.3.3 official firmware.
+
 **05/01/2024**
 > [!WARNING]
 > **Please restore firmware to factory settings before using this script version to avoid conflicts.** <br />
