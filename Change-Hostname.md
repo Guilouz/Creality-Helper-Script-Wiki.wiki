@@ -11,7 +11,7 @@ Changing the hostname can be useful if you have multiple K1 printers to give the
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
-- In the script, enter in `[Install Menu]` by typing `1` and validate with `Enter` and install `Hostname Service`:
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Hostname Service`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
