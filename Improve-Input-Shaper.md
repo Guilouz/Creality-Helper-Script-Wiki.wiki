@@ -49,7 +49,7 @@ Here are the tests that demonstrate this:
 
 <br />
 
-- Run `INPUT_SHAPER_CALIBRATION` macro to measure the X and Y axis resonances.
+- Run `INPUT_SHAPER_CALIBRATION` macro to measure the X and Y axis resonances and save results in printer.cfg file.
 
 <br />
 
