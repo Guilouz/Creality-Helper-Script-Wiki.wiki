@@ -16,7 +16,7 @@ Here you can find several useful links to improve your printer.
 
 - **Firmwares changes:**
 
-    https://github.com/xand3r40r93/CR4CU220812S11
+    https://github.com/Guilouz/Creality-K1-Extracted-Firmwares
 
 - **Creality Wiki:**
 
