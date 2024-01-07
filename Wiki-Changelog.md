@@ -1,3 +1,6 @@
+**07/01/2024 #2**
+- Updated script to v4.0.4 to fix **Fans Control Macros** functionality (M106) with new 1.3.3.3 firmware.
+
 **07/01/2024**
 - Updated script to v4.0.3 to improve `INPUT_SHAPER_CALIBRATION` macro in **Improved Shapers Calibrations** functionality.
 
