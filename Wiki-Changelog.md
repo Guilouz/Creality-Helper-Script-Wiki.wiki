@@ -1,3 +1,6 @@
+**07/01/2024**
+- Updated script to v4.0.3 to improve `INPUT_SHAPER_CALIBRATION` macro in **Improved Shapers Calibrations** functionality.
+
 **06/01/2024**
 - Added new 1.3.3.3 official firmware.
 - Updated script to v4.0.2 to fix Creality Web Interface removal.
