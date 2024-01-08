@@ -1,4 +1,15 @@
 **07/01/2024 #2**
+- Updated script to v4.1.0 to add new Dynamic Creality V2 logo (thanks to [lvlacleod](https://github.com/lvlacleod)).
+  
+  - Creality V1:
+    <img width="2543" alt="Capture d’écran 2024-01-08 à 22 54 32" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/9955bc1d-eef0-4c4a-8392-a6dba0cfeba9">
+
+  - Creality V2:
+    <img width="2543" alt="Capture d’écran 2024-01-08 à 22 54 46" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/33d10a0c-707d-42e5-a63a-0e512e716e2f">
+
+
+
+**07/01/2024 #2**
 - Updated script to v4.0.4 to fix **Fans Control Macros** functionality (M106) with new 1.3.3.3 firmware.
 
 **07/01/2024**
