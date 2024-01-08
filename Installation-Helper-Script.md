@@ -13,7 +13,7 @@ With this guide and my script you can install latest official builds and many ot
 
 <br />
 
-**Current script version:** v4.0.4
+**Current script version:** v4.1.0
 
 ## Install 'Installation Helper Script'
 
@@ -132,8 +132,8 @@ This menu allows you to customize your printer:
 - **Install & Remove `Guppy Screen`**
   - Guppy Screen is a touch UI for Klipper using APIs exposed by Moonraker. It replace Creality touch UI.
 
-- **Install `Creality Dynamic Logo for Fluidd`**
-  - Allows to have the dynamic Creality logo on the Fluidd Web interface.
+- **Install `Creality Dynamic Logos for Fluidd`**
+  - Allows to have the dynamic Creality logos on the Fluidd Web interface.
 
 <br />
 
