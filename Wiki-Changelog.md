@@ -1,4 +1,4 @@
-**07/01/2024 #2**
+**08/01/2024**
 - Updated script to v4.1.0 to add new Dynamic Creality V2 logo (thanks to [lvlacleod](https://github.com/lvlacleod)).
   
   - Creality V1:
