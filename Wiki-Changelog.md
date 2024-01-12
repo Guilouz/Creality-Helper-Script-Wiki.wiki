@@ -1,3 +1,10 @@
+**12/01/2024**
+- Updated script to v4.2.0:
+  - Fixed uninstall of `Obico`.
+  - Added mirror for `Entware` repo (thanks to [avoylenko](https://github.com/avoylenko)).
+  - Updated some macros for `Improved Shapers Calibrations`.
+  - Updated `Moonraker Timelapse` files.
+
 **08/01/2024**
 - Updated script to v4.1.0 to add new Dynamic Creality V2 logo (thanks to [lvlacleod](https://github.com/lvlacleod)).
   
