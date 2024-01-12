@@ -17,4 +17,5 @@ Special Thanks to:
 - [ballaswag](https://github.com/ballaswag) for Guppy Screen, Shapers Calibrations macros and fix with curl.
 - [Frix-x](https://github.com/Frix-x) for EXCITATE_AXIS_AT_FREQ macro.
 - [d3dorsett](https://github.com/d3dorsett) for fix for 504 Gateway Timeout error.
+- [avoylenko](https://github.com/avoylenko) for mirroring Entware repo.
 - Colt45RPM, NeverUsedID, DigitalPanhandler and [Zuffdesign](https://github.com/zuffdesign) for beta testing.
