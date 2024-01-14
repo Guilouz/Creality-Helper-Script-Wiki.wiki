@@ -1,3 +1,6 @@
+**14/01/2024**
+- Updated script to v4.2.1 to fix Moonraker Timelapse uninstall.
+
 **12/01/2024**
 - Updated script to v4.2.0:
   - Fixed uninstall of `Obico`.
