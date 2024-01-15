@@ -55,11 +55,11 @@ Here are the tests that demonstrate this:
 
 ## Extras
 
-- You can test X and Y axis resonances and generate graphs by running `TEST_RESONANCES_GRAPHS` macro (or `GUPPY_SHAPERS` macro with Guppy Screen).
+- You can test X and Y axis resonances and generate graphs by running `TEST_RESONANCES_GRAPHS` macro (or `GUPPY_SHAPERS` macro with Guppy Screen). More info [here](https://github.com/Frix-x/klippain-shaketune/blob/main/docs/macros/axis_tuning.md).
 
   <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/Resonances_Graph_Description.png">
 
-- You can perform a custom half-axis test to analyze and compare the frequency profiles of individual belts by running `BELTS_SHAPER_CALIBRATION` macro (or `GUPPY_BELTS_SHAPER_CALIBRATION` macro with Guppy Screen).
+- You can perform a custom half-axis test to analyze and compare the frequency profiles of individual belts by running `BELTS_SHAPER_CALIBRATION` macro (or `GUPPY_BELTS_SHAPER_CALIBRATION` macro with Guppy Screen). More info [here](https://github.com/Frix-x/klippain-shaketune/blob/main/docs/macros/belts_tuning.md).
 
   <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/Belts_Graph_Description.png">
 
