@@ -92,7 +92,7 @@ This menu allows you to install various useful features:
 - **`Screws Tilt Adjust Support`**
   - Allows to add support for Screws Tilt Adjust functionality.
 
-- **I`Moonraker Timelapse` (modified build for K1 Series)**
+- **`Moonraker Timelapse` (modified build for K1 Series)**
   - A 3rd party Moonraker component to create timelapse of 3D prints.
 
 - **`Camera settings Control` - More info in [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control) section**
