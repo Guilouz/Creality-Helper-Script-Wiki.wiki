@@ -1,3 +1,7 @@
+**15/01/2024**
+- Updated Timelapse file to fix file playback on Web Interface. Now use libx264 with fast encoding.
+  Please update latest script version, remove and reinstall `Moonraker Timelapse`.
+
 **14/01/2024**
 - Updated script to v4.2.1 to fix Moonraker Timelapse uninstall.
 
