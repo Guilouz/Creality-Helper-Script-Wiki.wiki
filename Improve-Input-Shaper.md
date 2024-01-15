@@ -53,7 +53,7 @@ Here are the tests that demonstrate this:
 
 <br />
 
-## Extra
+## Extras
 
 - You can test X and Y axis resonances and generate graphs by running `TEST_RESONANCES_GRAPHS` macro (or `GUPPY_SHAPERS` macro with Guppy Screen).
 
