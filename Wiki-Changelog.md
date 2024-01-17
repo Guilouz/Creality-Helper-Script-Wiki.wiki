@@ -1,3 +1,21 @@
+**17/01/2024**
+- Updated script to v4.3.0:
+  - `Fix for Reboot/Shutdown functions` has been renamed to `Host Controls Support` and it's no longer necessary to install Entware and sudo. <br />
+     Use **`opkg remove sudo`** command in SSH to uninstall it. And if not needed you can also remove `Entware`.
+  - Updated `Mobileraker Compagnion` installation with new patch for K1 and to add service to Moonraker. Remove and Reinstall it.
+  - Updated `Guppy Screen` installation to add service to Moonraker. Remove and Reinstall it.
+  - Added possibility to install and remove `Supervisor Lite` to allow managing services with Moonraker in Update Manager or on Web Interface (big thanks to [destinal](https://www.reddit.com/user/destinal/)):
+    
+    <img width="297" alt="Capture d’écran 2024-01-17 à 02 34 27" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/d62e7aac-14f1-4894-8872-60d18d041541"> <img width="349.5" alt="Capture d’écran 2024-01-17 à 02 21 55" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/2d0174a7-aaeb-4af1-8beb-170d5d295931">
+
+
+
+    It can be also used in SSH. <br />
+    **Usage:** `/usr/bin/supervisorctl [command] <service>` <br />
+    **Commands include:** `status` `stop` `start` `restart`
+
+    <img width="501" alt="Capture d’écran 2024-01-17 à 02 38 39" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/assets/12702322/aa644025-a959-4688-ba6b-a5bd473c1cf4">
+
 **15/01/2024**
 - Updated Timelapse file to fix file playback on Web Interface. Now use libx264 with fast encoding.
   Please update latest script version, remove and reinstall `Moonraker Timelapse`.
