@@ -13,7 +13,7 @@ With this guide and my script you can install latest official builds and many ot
 
 <br />
 
-**Current script version:** v4.2.1
+**Current script version:** v4.3.0
 
 ## Install 'Installation Helper Script'
 
@@ -65,7 +65,10 @@ This menu allows you to install various useful features:
 - **`Hostname Service` - More info in [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname) section**
   - Allows you to change the hostname of the machine (firmwares < 1.3.2.20)
 
-- **`Fix for Reboot/Shutdown functions`**
+- **`Supervisor Lite`**
+  - Allows managing services with Moonraker in Update Manager or on Web interface.
+
+- **`Host Controls Support`**
   - Allows the Reboot and Shutdown buttons to work on the Fluidd or Mainsail Web interface.
 
 - **`Klipper Adaptive Meshing & Purging` (modified build for K1 Series) - More info in [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP) section)**
