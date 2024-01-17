@@ -18,19 +18,19 @@ Here are the tests that demonstrate this:
 
 - Running `SHAPER_CALIBRATE AXIS=X` command, this is the result:
 
-  <img width="800" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/IS_01.png">
+  <img width="800" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_01.png">
 
 - And result for X axis have been saved in `printer.cfg` file:
 
-  <img width="693" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/IS_02.png">
+  <img width="693" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_02.png">
 
 - Now running `SHAPER_CALIBRATE AXIS=Y` command, this is the result:
 
-  <img width="1000" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/IS_03.png">
+  <img width="1000" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_03.png">
 
 - We see here that the result of the Y axis is also applied to the X axis and result have been saved in `printer.cfg` file:
 
-  <img width="679" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/IS_04.png">
+  <img width="679" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_04.png">
 
 - The X axis shaper measured just before was overwritten by the value measured on Y axis.
 
@@ -57,11 +57,11 @@ Here are the tests that demonstrate this:
 
 - You can test X and Y axis resonances and generate graphs by running `TEST_RESONANCES_GRAPHS` macro (or `GUPPY_SHAPERS` macro with Guppy Screen). More info [here](https://github.com/Frix-x/klippain-shaketune/blob/main/docs/macros/axis_tuning.md).
 
-  <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/Resonances_Graph_Description.png">
+  <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/Resonances_Graph_Description.png">
 
 - You can perform a custom half-axis test to analyze and compare the frequency profiles of individual belts by running `BELTS_SHAPER_CALIBRATION` macro (or `GUPPY_BELTS_SHAPER_CALIBRATION` macro with Guppy Screen). More info [here](https://github.com/Frix-x/klippain-shaketune/blob/main/docs/macros/belts_tuning.md).
 
-  <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Fix-issue-with-Input-Shaper/Belts_Graph_Description.png">
+  <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/Belts_Graph_Description.png">
 
 - You can maintain a specified excitation frequency for a period of time to diagnose and locate a vibration source by running `EXCITATE_AXIS_AT_FREQ` macro.
 
