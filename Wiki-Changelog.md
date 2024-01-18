@@ -1,3 +1,6 @@
+**18/01/2024**
+- Updated script to v4.3.1. Update is now checked when launching the script. 
+
 **17/01/2024**
 - Updated script to v4.3.0:
   - `Fix for Reboot/Shutdown functions` has been renamed to `Host Controls Support` and it's no longer necessary to install Entware and sudo. <br />
