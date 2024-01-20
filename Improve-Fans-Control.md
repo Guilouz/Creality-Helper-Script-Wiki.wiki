@@ -89,7 +89,7 @@ It's possible to control hotend and side fans during nozzle cleaning process. Th
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
-- You can change the fan speed, open `printer_params.cfg` file:
+- You can change the fan speed, open `nozzle-cleaning-fan-control.cfg` file located in 'Helper-Script' directory:
 
    - On original Fluidd Web Interface go to `Configuration` icon on the left side.
    - On original Mainsail Web Interface go to `Machine` tab on the left side.
