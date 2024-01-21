@@ -28,7 +28,7 @@ It's possible to control camera settings with macros.
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Camera-Settings-Control/Camera_02.png">
 
-- When restarting the printer your camera settings will not be preserved, to correct this open `camera-settings.cfg` and add this lines by modifying the desired values:
+- When restarting the printer your camera settings will not be preserved, to correct this open `camera-settings.cfg` located in `Helper-Script` folder and add this lines by modifying the desired values:
 
   ```
   [delayed_gcode LOAD_CAM_SETTINGS]
