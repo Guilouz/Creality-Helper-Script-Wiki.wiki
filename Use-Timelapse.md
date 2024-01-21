@@ -21,32 +21,6 @@ This process installs a version of Timelapse compatible with K1 Series.
 
 ## Configuration
 
--  Open `moonraker.conf` file:
-
-   - On original Fluidd Web Interface go to `Configuration` icon on the left side.
-   - On original Mainsail Web Interface go to `Machine` tab on the left side.
-
-- Enable this lines by removing `#` before like this (or add this lines if you don't have them):
-
-  ```
-  # Remove '#' to enable Timelapse function and replace port '4408' by '4409' in snapshoturl if you use Mainsail
-  [timelapse]
-  output_path: /usr/data/printer_data/timelapse/
-  frame_path: /usr/data/printer_data/frames/
-  snapshoturl: http://localhost:4408/webcam/?action=snapshot
-  ```
-
-> [!NOTE]
-> Replace port `4408` to `4409` in `snapshoturl` if you only use Mainsail.
-
-- Then, click on `SAVE & RESTART` button in the top right corner.
-
-- Open `printer.cfg` file and add this line to include Timelapse:
-
-  ```
-  [include timelapse.cfg]
-  ```
-
 - You can now configure Timelapse settings:
 
   - On original Fluidd Web Interface go to `Settings` icon on the left side then to `Timelapse`.
