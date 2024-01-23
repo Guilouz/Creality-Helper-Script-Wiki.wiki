@@ -39,6 +39,12 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
   cd && sh ./installer.sh
   ```
 
+- If you encounter an error like _"**wget: write error: No space left on device**"_, you can delete cache with this command:
+
+  ```
+  rm -rf /root/.cache
+  ```
+
 <br />
 
 ## Install Menu
