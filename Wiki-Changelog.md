@@ -1,3 +1,6 @@
+**28/01/2024**
+- Updated script to v4.3.5 to fix Entware detection.
+
 **27/01/2024**
 - Updated script to v4.3.4:
   - Cache is now cleaned at startup.
