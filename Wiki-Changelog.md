@@ -1,5 +1,5 @@
 **27/01/2024**
-- Updated script to v4.3.3:
+- Updated script to v4.3.4:
   - Cache is now cleaned at startup.
   - Improved Entware detection.
   - It's now possible to prevent and re-allow updating configuration files when Klipper restarts.
