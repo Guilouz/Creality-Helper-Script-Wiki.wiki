@@ -1,3 +1,12 @@
+**27/01/2024**
+- Updated script to v4.3.3:
+  - Cache is now cleaned at startup.
+  - Improved Entware detection.
+  - It's now possible to prevent and re-allow updating configuration files when Klipper restarts.
+  - Configuration files are now saved in /user/data/printer_data/config/backup_config.tar.gz when using Backup/Restore functionalities.
+  - Added a check for installing Camera Settings Control which cannot be used on newer camera versions.
+  - Minor fixes and improvements.
+
 **23/01/2024**
 - Added new 1.3.3.5 official firmware. Changes can be found [here](https://github.com/Guilouz/Creality-K1-Extracted-Firmwares/commit/69fc4c72f1573b837080d4770f35861a1f416e20#diff-7cf10e89bc7b5d1a93d931952b5d52c5792621a5568e8d2da2c4bbc7544cfd8f).
 - Updated script to v4.3.2 with improved Guppy Screen installer and uninstaller.
