@@ -7,7 +7,7 @@
   - Improved Entware detection.
   - It's now possible to prevent and re-allow updating configuration files when Klipper restarts.
   - Configuration files are now saved in /user/data/printer_data/config/backup_config.tar.gz when using Backup/Restore functionalities.
-  - Added a check for installing Camera Settings Control which cannot be used on newer camera versions.
+  - Added a check for installing `Camera Settings Control` which cannot be used on newer camera versions.
   - Minor fixes and improvements.
 
 **23/01/2024**
