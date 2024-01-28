@@ -1,5 +1,7 @@
 **28/01/2024 #2**
 - Updated script to v4.3.6 to add more checks for auto-update.
+- Updated `Improved Shapers Calibrations` macros to control MCU Fan when `Fans Control Macros` is installed.
+- Added new `LUBRICATE_RODS` macro for `Usefull Macros` function (Thanks to [Tombraider2006](https://github.com/Tombraider2006)).
 
 **28/01/2024**
 - Updated script to v4.3.5 to fix Entware detection.
