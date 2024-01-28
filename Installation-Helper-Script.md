@@ -13,7 +13,7 @@ With this guide and my script you can install latest official builds and many ot
 
 <br />
 
-**Current script version:** v4.3.5
+**Current script version:** v4.3.6
 
 ## Install 'Installation Helper Script'
 
