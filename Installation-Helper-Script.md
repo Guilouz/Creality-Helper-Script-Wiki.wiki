@@ -107,10 +107,10 @@ This menu allows you to install various useful features:
 - **`Camera settings Control` - More info in [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control) section**
   - Allows to install macros needed to control camera settings.
 
-- **`OctoEverywhere` - More info here: [Github](https://github.com/QuinnDamerell/OctoPrint-OctoEverywhere)**
+- **`OctoEverywhere` - More info here: [Blog](https://blog.octoeverywhere.com/remote-access-for-the-creality-k1-and-k1-max/)**
   - Cloud empower your Klipper printers with free, private, and unlimited remote access to your full web control portal from anywhere!
 
-- **`Obico` - More info here: [Github](https://github.com/TheSpaghettiDetective/moonraker-obico)**
+- **`Obico` - More info here: [Blog](https://www.obico.io/blog/remote-access-creality-k1/)**
   - Obico is a Moonraker plugin that allows you to monitor and control your 3D printer from anywhere.
 
 - **`Mobileraker Companion` (modified build for K1 Series) - More info here: [Github](https://github.com/Clon1998/mobileraker_companion#how-it-works)**
