@@ -1,3 +1,6 @@
+**28/01/2024 #2**
+- Script updated to v4.3.6 to add more checks for auto-update.
+
 **28/01/2024**
 - Updated script to v4.3.5 to fix Entware detection.
 
