@@ -1,4 +1,4 @@
-Here you can find several useful links to improve your printer.
+Here you can find several useful links.
 
 <br />
 
