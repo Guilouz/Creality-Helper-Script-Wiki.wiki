@@ -42,7 +42,7 @@ This guide explain how to install firmware and enable Root access.
 
 - When you are on the home screen, you can remove the USB drive.
 
-- Perfom a new Self Check by going to `Settings` -> `Self-check`.
+- Perfom a new Self Check on the new firmware by going to `Settings` -> `Self-check`.
 
 
 <br />
