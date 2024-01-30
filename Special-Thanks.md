@@ -19,5 +19,5 @@ Special Thanks to:
 - [d3dorsett](https://github.com/d3dorsett) for fix for 504 Gateway Timeout error.
 - [avoylenko](https://github.com/avoylenko) for mirroring Entware repo.
 - [Tombraider2006](https://github.com/Tombraider2006) for LUBRICATE_RODS macro.
-- BootyCall Jones and sozkara for WARMUP macro.
+- BootyCall Jones and sozkara from [D3vil Design Discord](https://discord.gg/d3vil-design) for WARMUP macro.
 - Colt45RPM, NeverUsedID, DigitalPanhandler and [Zuffdesign](https://github.com/zuffdesign) for beta testing.
