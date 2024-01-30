@@ -22,4 +22,10 @@ Here you can fin useful macros can be used. Copy them in `gcode_macro.cfg` file.
 
   <img width="600" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Useful-Macros/Macro_03.png">
 
+- You can perform a Stress Test with `WARMUP` macro to move the hotend at a defined acceleration with the aim of "warming up" the bearings and rods in order to achieve better movements of the axes and increase the maximum acceleration values. You can define some parameters like numbers of loops, maximum acceleration of X and Y axis:
+
+  <img width="400" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Useful-Macros/Macro_04.png">
+
+- You can perform `LUBRICATE_RODS` macro to move the hotend along the X and Y axis to spread grease or oil when lubricating the axes.
+
 <br />
