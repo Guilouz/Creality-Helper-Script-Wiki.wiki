@@ -1,3 +1,8 @@
+**30/01/2024 #2**
+- Updated script to v4.3.9:
+  - Improved `Informations Menu`.
+  - Added Device SN and MAC Address in `System Menu`.
+
 **30/01/2024**
 - Updated script to v4.3.8:
   - Script now detects if printer is K1, K1C or K1 Max and blocks some features not compatible for the KE series (Thanks to [destinal](https://www.reddit.com/user/destinal/)).
