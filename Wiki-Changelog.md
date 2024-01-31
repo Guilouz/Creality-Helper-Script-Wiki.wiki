@@ -1,3 +1,9 @@
+**31/01/2024**
+- Updated script to v4.4.0:
+  - Added possibility to clear logs files in `Tools Menu`.
+  - Added timeouts during errors.
+  - Minnor improvements.
+
 **30/01/2024 #2**
 - Updated script to v4.3.9:
   - Improved `Informations Menu`.
