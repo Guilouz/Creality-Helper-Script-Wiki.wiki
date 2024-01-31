@@ -138,7 +138,7 @@ This menu allows you to customize your printer:
 - **Remove & Restore `Creality Web Interface`**
   - To remove Creality Web Interface and replace it with Fluidd or Mainsail on port 80.
 
-- **Install & Remove `Guppy Screen`**
+- **Install & Remove `Guppy Screen` - More info here: [Github](https://github.com/ballaswag/guppyscreen)**
   - Guppy Screen is a touch UI for Klipper using APIs exposed by Moonraker. It replace Creality touch UI.
 
 - **Install `Creality Dynamic Logos for Fluidd`**
