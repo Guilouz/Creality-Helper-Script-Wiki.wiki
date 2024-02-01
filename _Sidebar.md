@@ -22,7 +22,7 @@
 >>> **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging)** <br />
 >>> **• [Buzzer Support](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support)** <br />
 >>> **• Nozzle Cleaning Fan Control** <br />
->>> **• [Fans Control Macros](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fans-Control-Macros)** <br />
+>>> **• Fans Control Macros** <br />
 >>> **• [Improved Shapers Calibrations](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations)** <br />
 >>> **• [Useful Macros](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros)** <br />
 >>> **• Save Z-Offset Macros** <br />
@@ -50,6 +50,7 @@
 > **• [Configure Camera](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera)** <br />
 > **• [Change Wi-Fi location](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi‐Fi-location)** <br />
 ## Improvements
+> **• [Improve Fans Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control)** <br />
 > **• [Fix printing Gcode from folder](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fix-printing-Gcode-from-folder)** <br />
 > **• [Calibrate Extruder](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Calibrate-Extruder)** <br />
 ## Others
