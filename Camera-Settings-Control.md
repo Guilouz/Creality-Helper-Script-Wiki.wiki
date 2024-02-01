@@ -5,6 +5,9 @@ It's possible to control camera settings with macros.
 > [!NOTE]
 > **This procedure must be repeated after restoring the printer to factory settings.**
 
+> [!WARNING]
+> **This feature is not compatible with the new hardware version of the camera.**
+
 <br />
 
 ## Installation
