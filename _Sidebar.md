@@ -9,9 +9,9 @@
 > **• [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings)** <br />
 ## Installation Helper Script
 > **• [Install 'Installation-Helper-Script'](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-'Installation-Helper-Script')** <br />
-> **• [Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-Entware)** <br />
-> **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP)** <br />
-> **• [Moonraker Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Timelapse)** <br />
+> **• [Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware)** <br />
+> **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging)** <br />
+> **• [Moonraker Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse)** <br />
 > **• [Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Motherboard-Buzzer)** <br />
 > **• [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control)** <br />
 > **• [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname)** <br />
