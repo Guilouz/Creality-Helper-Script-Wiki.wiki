@@ -27,22 +27,30 @@ If you have already installed Moonraker, Fluidd or Mainsail provided by Creality
   cd && wget --no-check-certificate https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/installer.sh
   ```
 
-  <u>Note:</u> You can update the script directly on the script but if you need to update it manually, enter this command:
-
-  ```
-  cd && rm -f installer.sh && wget --no-check-certificate https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/installer.sh
-  ```
-
 - And enter this command to run the script:
 
   ```
   cd && sh ./installer.sh
   ```
 
-- If you encounter an error like _"**wget: write error: No space left on device**"_, you can delete cache with this command:
+> [!NOTE]
+> You can update the script directly on the script but if you need to update it manually, enter this command:
 
   ```
-  rm -rf /root/.cache
+  cd && rm -f installer.sh && wget --no-check-certificate https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/installer.sh
+  ```
+
+<br />
+
+- If you encounter an issue to download script, make sure your system date and time are correct. You can check this with the command:
+
+  ```
+  date
+  ```
+- To change the date and time use the following command in this format:
+
+  ```
+  date -s "YYYY-MM-DD HH:MM:SS"
   ```
 
 <br />
