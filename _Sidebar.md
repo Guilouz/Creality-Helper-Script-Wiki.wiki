@@ -91,6 +91,6 @@
     <li><a href="https://www.printables.com/@Guilouz/models" target="_blank">Printables (Guilouz)</a></li>
     <li><a href="https://www.printables.com/fr/@Henlor_358992/models" target="_blank">Printables (Henlor)</a></li>
 </ul>
-
+<br />
 <p><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks">Special Thanks</a></p>
 </b>
