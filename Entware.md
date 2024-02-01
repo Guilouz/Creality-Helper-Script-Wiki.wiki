@@ -1,6 +1,6 @@
 Entware is a software repository for devices which use the Linux kernel.
 
-Installing Entware allows packages to be added to your printer to perform new tasks or provide other functionality than what it was marketed for, or simply to perform those functions better.
+Installing Entware allows ton install packages to your printer to perform new tasks or provide other functionality than what it was marketed for, or simply to perform those functions better.
 
 <br />
 
