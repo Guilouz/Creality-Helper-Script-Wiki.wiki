@@ -1,4 +1,4 @@
-Changing the hostname can be useful if you have multiple K1 printers to give them each a different hostname.
+This allow to change the hostname. It can be useful if you have multiple K1 printers to give them each a different hostname.
 
 <br />
 
