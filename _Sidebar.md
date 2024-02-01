@@ -18,7 +18,6 @@
 ## Configuration / Use
 > **• [SSH Connection](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)** <br />
 > **• [Access to Web Interface](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface)** <br />
-> **• [Update Manager](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Update-Manager)** <br />
 > **• [Configure Camera](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera)** <br />
 > **• [Change Wi-Fi location](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi‐Fi-location)** <br />
 ## Improvements
