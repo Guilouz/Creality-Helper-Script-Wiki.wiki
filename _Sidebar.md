@@ -18,7 +18,7 @@
 <h2>Installation Helper Script</h2>
 <ul>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation">Helper Script Installation</a></li>
-        <li><b>[ INSTALL/REMOVE MENU ]</b></a></li>
+        <li><b>INSTALL/REMOVE MENU</b></a></li>
         <ul>
             <li>Moonraker and Nginx</li>
             <li>Fluidd</li>
@@ -42,7 +42,7 @@
             <li>Obico</li>
             <li>Mobileraker Companion</li>
         </ul>
-        <li><b>[ BACKUP & RESTORE MENU ]</b></li>
+        <li><b>BACKUP & RESTORE MENU</b></li>
         <ul>
             <li>Backup/Restore Klipper configuration files</li>
         </ul>
@@ -53,7 +53,7 @@
             <li>Guppy Screen</li>
             <li>Creality Dynamic Logos for Fluidd</li>
         </ul>
-        <li><b>[ TOOLS MENU ]</b></li>
+        <li><b>TOOLS MENU</b></li>
         <ul>
             <li>Prevent/Allow updating Klipper configuration files</li>
             <li>Restore a previous firmware</li>
@@ -92,5 +92,5 @@
     <li><a href="https://www.printables.com/fr/@Henlor_358992/models" target="_blank">Printables (Henlor)</a></li>
 </ul>
 <br />
-<p><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks">Special Thanks</a></p>
+<p><b><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks">Special Thanks</a></b></p>
 </b>
