@@ -46,7 +46,7 @@
         <ul>
             <li>Backup/Restore Klipper configuration files</li>
         </ul>
-        <li><b>[ CUSTOMIZE MENU ]</b></li>
+        <li><b>CUSTOMIZE MENU</b></li>
         <ul>
             <li>Custom Boot Display</li>
             <li>Remove/Restore Creality Web Interface</li>
