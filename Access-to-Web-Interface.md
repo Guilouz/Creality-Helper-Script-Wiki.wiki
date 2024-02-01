@@ -24,7 +24,7 @@
 
 ## Alternative
 
-With [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-'Installation-Helper-Script') you can also remove Creality Web Interface and replace it by Fluidd or Mainsail to use one of them on port 80.
+With [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) you can also remove Creality Web Interface and replace it by Fluidd or Mainsail to use one of them on port 80.
 
 This can be useful in some cases if an application or hardware does not support the IP address with a defined port like the BigTreeTech Knomi V2.
 
