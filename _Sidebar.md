@@ -1,66 +1,94 @@
 <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Home/logo.png">
 
-## Informations
-> **• [About](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki)** <br />
-> **• [Wiki Changelog](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Wiki-Changelog)** <br />
-## Firmwares
-> **• [Install & Update Rooted Firmware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-&-Update-Rooted-Firmware)** <br />
-> **• [Restore to previous Firmware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-to-previous-Firmware)** <br />
-> **• [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings)** <br />
-> **• [SSH Connection](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)** <br />
-## Installation Helper Script
-> **• [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation)** <br />
->> **• [ INSTALL / REMOVE MENU ]** <br />
->>> **• Moonraker and Nginx** <br />
->>> **• Fluidd** <br />
->>> **• Mainsail** <br />
->>> **• Supervisor Lite** <br />
->>> **• [Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware)** <br />
->>> **• Klipper Gcode Shell Command** <br />
->>> **• [Hostname Service](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Hostname-Service)** <br />
->>> **• Host Controls Support** <br />
->>> **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging)** <br />
->>> **• [Buzzer Support](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support)** <br />
->>> **• Nozzle Cleaning Fan Control** <br />
->>> **• Fans Control Macros** <br />
->>> **• [Improved Shapers Calibrations](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations)** <br />
->>> **• [Useful Macros](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros)** <br />
->>> **• Save Z-Offset Macros** <br />
->>> **• Screws Tilt Adjust Support** <br />
->>> **• [Moonraker Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse)** <br />
->>> **• [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control)** <br />
->>> **• OctoEverywhere** <br />
->>> **• Obico** <br />
->>> **• Mobileraker Companion** <br />
+<h2>Informations</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki">About</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Wiki-Changelog">Wiki Changelog</a></li>
+</ul>
 
->> **• [ BACKUP & RESTORE MENU ]** <br />
->>> **• Backup/Restore Klipper configuration files** <br />
+<h2>Firmwares</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-&-Update-Rooted-Firmware">Install & Update Rooted Firmware</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-to-previous-Firmware">Restore to previous Firmware</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings">Reset Factory Settings</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection">SSH Connection</a></li>
+</ul>
 
->> **• [ CUSTOMIZE MENU ]** <br />
->>> **• Custom Boot Display** <br />
->>> **• Remove/Restore Creality Web Interface** <br />
->>> **• Guppy Screen** <br />
->>> **• Creality Dynamic Logos for Fluidd** <br />
+<h2>Installation Helper Script</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation">Helper Script Installation</a></li>
+        <li><b>[ INSTALL/REMOVE MENU ]</b></a></li>
+        <ul>
+            <li>Moonraker and Nginx</li>
+            <li>Fluidd</li>
+            <li>Mainsail</li>
+            <li>Supervisor Lite</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware">Entware</a></li>
+            <li>Klipper Gcode Shell Command</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Hostname-Service">Hostname Service</a></li>
+            <li>Host Controls Support</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging">Klipper Adaptive Meshing & Purging</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support">Buzzer Support</a></li>
+            <li>Nozzle Cleaning Fan Control</li>
+            <li>Fans Control Macros</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations">Improved Shapers Calibrations</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros">Useful Macros</a></li>
+            <li>Save Z-Offset Macros</li>
+            <li>Screws Tilt Adjust Support</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse">Moonraker Timelapse</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control">Camera Settings Control</a></li>
+            <li>OctoEverywhere</li>
+            <li>Obico</li>
+            <li>Mobileraker Companion</li>
+        </ul>
+        <li><b>[ BACKUP & RESTORE MENU ]</b></li>
+        <ul>
+            <li>Backup/Restore Klipper configuration files</li>
+        </ul>
+        <li><b>[ CUSTOMIZE MENU ]</b></li>
+        <ul>
+            <li>Custom Boot Display</li>
+            <li>Remove/Restore Creality Web Interface</li>
+            <li>Guppy Screen</li>
+            <li>Creality Dynamic Logos for Fluidd</li>
+        </ul>
+        <li><b>[ TOOLS MENU ]</b></li>
+        <ul>
+            <li>Prevent/Allow updating Klipper configuration files</li>
+            <li>Restore a previous firmware</li>
+        </ul>
+</ul>
 
->> **• [ TOOLS MENU ]** <br />
->>> **• Prevent/Allow updating Klipper configuration files** <br />
->>> **• Restore a previous firmware** <br />
-## Configuration / Use
-> **• [Access to Web Interface](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface)** <br />
-> **• [Configure Camera](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera)** <br />
-> **• [Change Wi-Fi location](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi‐Fi-location)** <br />
-## Improvements
-> **• [Improve Fans Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control)** <br />
-> **• [Fix printing Gcode from folder](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fix-printing-Gcode-from-folder)** <br />
-> **• [Calibrate Extruder](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Calibrate-Extruder)** <br />
-## Others
-> **• [Boards Layout](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Boards-Layout)** <br />
-> **• [Files Location](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Files-Location)** <br />
-> **• [Useful Links](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Links)** <br />
-## Slicers
-> **• [OrcaSlicer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/OrcaSlicer)** <br />
-## STL Files
-> **• [Printables (Guilouz)](https://www.printables.com/@Guilouz/models)** <br />
-> **• [Printables (Henlor)](https://www.printables.com/fr/@Henlor_358992/models)** <br />
+<h2>Configuration / Use</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface">Access to Web Interface</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera">Configure Camera</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi-Fi-location">Change Wi-Fi location</a></li>
+</ul>
 
-**[Special Thanks](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks)** <br />
+<h2>Improvements</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control">Improve Fans Control</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fix-printing-Gcode-from-folder">Fix printing Gcode from folder</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Calibrate-Extruder">Calibrate Extruder</a></li>
+</ul>
+
+<h2>Others</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Boards-Layout">Boards Layout</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Files-Location">Files Location</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Links">Useful Links</a></li>
+</ul>
+
+<h2>Slicers</h2>
+<ul>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/OrcaSlicer">OrcaSlicer</a></li>
+</ul>
+
+<h2>STL Files</h2>
+<ul>
+    <li><a href="https://www.printables.com/@Guilouz/models" target="_blank">Printables (Guilouz)</a></li>
+    <li><a href="https://www.printables.com/fr/@Henlor_358992/models" target="_blank">Printables (Henlor)</a></li>
+</ul>
+
+<p><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks">Special Thanks</a></p>
