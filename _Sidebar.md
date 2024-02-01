@@ -1,5 +1,6 @@
 <img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Home/logo.png">
 
+<b>
 <h2>Informations</h2>
 <ul>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki">About</a></li>
@@ -92,3 +93,4 @@
 </ul>
 
 <p><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Special-Thanks">Special Thanks</a></p>
+</b>
