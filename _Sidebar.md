@@ -8,7 +8,7 @@
 > **• [Restore to previous Firmware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-to-previous-Firmware)** <br />
 > **• [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings)** <br />
 ## Installation Helper Script
-> **• [Install 'Installation-Helper-Script'](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-'Installation-Helper-Script')** <br />
+> **• [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation)** <br />
 > **• [Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware)** <br />
 > **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging)** <br />
 > **• [Moonraker Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse)** <br />
