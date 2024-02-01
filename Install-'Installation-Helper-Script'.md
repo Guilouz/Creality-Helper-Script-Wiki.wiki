@@ -15,7 +15,7 @@ With this guide and my script you can install latest official builds and many ot
 
 **Current script version:** v4.4.0
 
-## Install 'Installation Helper Script'
+## Installation
 
 If you have already installed Moonraker, Fluidd or Mainsail provided by Creality, please uninstall them first using `[Remove] Menu`.
 
