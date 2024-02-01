@@ -3,24 +3,24 @@
 ## Informations
 > **• [About](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki)** <br />
 > **• [Wiki Changelog](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Wiki-Changelog)** <br />
-## Installation / Restoration
+## Firmware Installation / Restoration
 > **• [Install & Update Rooted Firmware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-&-Update-Rooted-Firmware)** <br />
 > **• [Restore to previous Firmware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-to-previous-Firmware)** <br />
 > **• [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings)** <br />
+## Installation Helper Script
 > **• [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script)** <br />
 > **• [Install Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-Entware)** <br />
-## Configuration / Use
-> **• [SSH Connection](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)** <br />
-> **• [Access to Web Interface](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface)** <br />
-> **• [Update Manager](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Update-Manager)** <br />
-> **• [Configure Camera](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera)** <br />
 > **• [Use KAMP](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-KAMP)** <br />
 > **• [Use Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Timelapse)** <br />
 > **• [Use Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Motherboard-Buzzer)** <br />
 > **• [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control)** <br />
 > **• [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname)** <br />
+## Configuration / Use
+> **• [SSH Connection](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)** <br />
+> **• [Access to Web Interface](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface)** <br />
+> **• [Update Manager](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Update-Manager)** <br />
+> **• [Configure Camera](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera)** <br />
 > **• [Change Wi-Fi location](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi‐Fi-location)** <br />
-
 ## Improvements
 > **• [Improve Input Shaper](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Input-Shaper)** <br />
 > **• [Improve Bed Mesh](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Bed-Mesh)** <br />
