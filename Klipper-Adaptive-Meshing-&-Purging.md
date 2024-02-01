@@ -15,7 +15,7 @@ More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive
 
 ## Installation
 
-- Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
+- Make sure you have followed this [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
 
 - In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Klipper Adaptive Meshing & Purging`:
 
