@@ -18,7 +18,7 @@
 <h2>Installation Helper Script</h2>
 <ul>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation">Helper Script Installation</a></li>
-        <li><b>INSTALL/REMOVE MENU</b></a></li>
+        <li><b>INSTALL MENU</b></a></li>
         <ul>
             <li>Moonraker and Nginx</li>
             <li>Fluidd</li>
