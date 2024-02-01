@@ -12,7 +12,7 @@
 > **• [Entware](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware)** <br />
 > **• [Klipper Adaptive Meshing & Purging](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging)** <br />
 > **• [Moonraker Timelapse](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse)** <br />
-> **• [Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Use-Motherboard-Buzzer)** <br />
+> **• [Motherboard Buzzer](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Motherboard-Buzzer)** <br />
 > **• [Camera Settings Control](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control)** <br />
 > **• [Change Hostname](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Hostname)** <br />
 ## Configuration / Use
