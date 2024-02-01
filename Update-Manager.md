@@ -5,7 +5,7 @@ It's possible to update Klipper extensions using Moonraker.
 <br /><br />
 
 > [!NOTE]
-> Changes are now automatically applied by the latest version of [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Install-'Installation-Helper-Script').
+> Changes are now automatically applied by the latest version of [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation).
 
 <br />
 
