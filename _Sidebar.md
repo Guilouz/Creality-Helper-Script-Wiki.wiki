@@ -31,7 +31,7 @@
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging">Klipper Adaptive Meshing & Purging</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support">Buzzer Support</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Nozzle-Cleaning-Fan-Control">Nozzle Cleaning Fan Control</a></li>
-            <li><a hre="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fans-Control-Macros">Fans Control Macros</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fans-Control-Macros">Fans Control Macros</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations">Improved Shapers Calibrations</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros">Useful Macros</a></li>
             <li>Save Z-Offset Macros</li>
