@@ -14,13 +14,9 @@ This returns **_code:"key514", "msg":"Malformed command args..._** error.
 - Connect to SSH (Guide is available [here](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)).
 
 - Enter the following commands (one by one):
-
-  ```
-  cd /usr/share/klipper/klippy/
-  ```
  
   ```
-  rm -f gcode.py gcode.pyc
+  rm -f /usr/share/klipper/klippy/gcode.py /usr/share/klipper/klippy/gcode.pyc
   ```
  
   ```
