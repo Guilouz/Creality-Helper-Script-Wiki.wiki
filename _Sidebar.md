@@ -64,7 +64,7 @@
 <ul>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Access-to-Web-Interface">Access to Web Interface</a></li>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Configure-Camera">Configure Camera</a></li>
-    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi-Fi-location">Change Wi-Fi location</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Change-Wi%E2%80%90Fi-location">Change Wi-Fi location</a></li>
 </ul>
 
 <h2>Improvements</h2>
