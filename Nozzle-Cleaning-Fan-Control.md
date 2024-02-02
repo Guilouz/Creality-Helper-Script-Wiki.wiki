@@ -1,8 +1,8 @@
-## Control fans when cleaning the nozzle
-
-It's possible to control hotend and side fans during nozzle cleaning process. This allows quieter cooling.
+This allows to control hotend and side fans during nozzle cleaning process to have quieter cooling.
 
 <br />
+
+## Installation
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
 
