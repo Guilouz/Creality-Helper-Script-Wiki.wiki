@@ -51,7 +51,7 @@
             <li>Custom Boot Display</li>
             <li>Remove/Restore Creality Web Interface</li>
             <li>Guppy Screen</li>
-            <li>Creality Dynamic Logos for Fluidd</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Creality-Dynamic-Logos-for-Fluidd">Creality Dynamic Logos for Fluidd</a></li>
         </ul>
         <li><b>TOOLS MENU</b></li>
         <ul>
