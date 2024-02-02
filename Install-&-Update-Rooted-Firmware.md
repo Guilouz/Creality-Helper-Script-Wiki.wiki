@@ -16,7 +16,7 @@ This guide explain how to install firmware and enable Root access.
 <br />
 
 > [!NOTE]
-> Firmwares works on K1, K1C and K1 Max, the detection of the correct printer being carried out by the firmware.
+> Firmware works on K1, K1C and K1 Max, detection of the correct printer is done by the firmware.
 
 <br />
 
@@ -59,7 +59,7 @@ This can be useful if you have made modifications to the printer (BLTouch etc...
 
 - Plug USB drive on the front of the printer and turn it on.
 
-- At startup, Startup Self Check will be skipped.
+- At startup, Self Check will be skipped.
 
 - If you leave the USB drive inserted the Startup Self Check will still be ignored even after reboot.
 
