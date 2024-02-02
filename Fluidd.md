@@ -17,4 +17,8 @@ Fluidd is a free and open-source Klipper web interface for managing your 3d prin
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
+- Once is installed, to access to the original Fluidd Web Interface, just use your printer's IP address with port 4408 in your Web browser such as: `http://xxx.xxx.xxx.xxx:4408/` (replacing xxx.xxx.xxx.xxx by your local IP address).
+
+  <img width="2500" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Access-to-Web-Interface/Fluidd_Web_Interface.png">
+
 <br />
