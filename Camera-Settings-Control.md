@@ -1,4 +1,4 @@
-It's possible to control camera settings with macros.
+This allows to control camera settings with macros.
 
 <br />
 
