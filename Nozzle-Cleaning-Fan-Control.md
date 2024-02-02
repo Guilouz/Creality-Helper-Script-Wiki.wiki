@@ -2,6 +2,11 @@ This allows to control hotend and side fans during nozzle cleaning process to ha
 
 <br />
 
+> [!NOTE]
+> **This procedure must be repeated after restoring the printer to factory settings.**
+
+<br />
+
 ## Installation
 
 - Make sure you have followed this [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) section before.
