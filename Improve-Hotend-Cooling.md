@@ -1,4 +1,6 @@
-Here you can find different tips to improve fans control.
+By default at the end of a print, the hotend is cooled by its fan which runs at 100%.
+
+By making this change, the hotend fan speed will be reduced to 80% and the side fan will also be enabled at 40%. This allows faster and quieter cooling.
 
 <br />
 
@@ -7,13 +9,7 @@ Here you can find different tips to improve fans control.
 
 <br />
 
-## Improve hotend cooling at the end of printing
-
-By default at the end of a print, the hotend is cooled by its fan which runs at 100%.
-
-By making this change, the hotend fan speed will be reduced to 80% and the side fan will also be enabled at 40%. This allows faster and quieter cooling.
-
-<br />
+## Configuration
 
 -  Open `gcode_macro.cfg` file:
 
