@@ -11,6 +11,11 @@ Note that Moonraker does not come bundled with a client, you will need to instal
 
 <br />
 
+> [!NOTE]
+> **This procedure must be repeated after restoring the printer to factory settings.**
+
+<br />
+
 ## Installation
 
 - Make sure you have followed this [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
