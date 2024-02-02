@@ -47,6 +47,6 @@ You can easily restore current Firmware to a previous Firmware.
 
 - When the process is complete, if it says it's successful, just turn off the printer and turn it back on to boot into the new firmware.
 
-- Follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Restore-Factory-Settings) section to restore default settings.
+- Follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section to restore default settings.
 
 <br />
