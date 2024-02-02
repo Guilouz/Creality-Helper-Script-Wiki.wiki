@@ -30,7 +30,7 @@
             <li>Host Controls Support</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging">Klipper Adaptive Meshing & Purging</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support">Buzzer Support</a></li>
-            <li>Nozzle Cleaning Fan Control</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Nozzle-Cleaning-Fan-Control">Nozzle Cleaning Fan Control</a></li>
             <li>Fans Control Macros</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations">Improved Shapers Calibrations</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros">Useful Macros</a></li>
