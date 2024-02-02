@@ -1,6 +1,6 @@
 ## Creality Web Interface
 
-- To access to the classic Creality Web Interface, just use `Creality Print` slicer as usual or just use your printer's IP address in your Web browser.
+- To access to the classic Creality Web Interface, just use `Creality Print` slicer as usual or just use your printer's IP address in your Web browser such as: `http://xxx.xxx.xxx.xxx` (replacing xxx.xxx.xxx.xxx by your local IP address)..
 
   <img width="2500" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Access-to-Web-Interface/Creality_Web_Interface.png">
 
