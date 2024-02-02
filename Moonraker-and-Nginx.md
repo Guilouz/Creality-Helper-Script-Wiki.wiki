@@ -1,0 +1,22 @@
+This allows to install Moonraker and Nginx.
+
+Moonraker is a Python 3 based web server that exposes APIs with which client applications may use to interact with Klipper firmware.
+
+<br />
+
+Note that Moonraker does not come bundled with a client, you will need to install one. The following clients are currently available:
+
+- [Mainsail](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mainsail) by [Mainsail Crew](https://github.com/mainsail-crew)
+- [Fluidd](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fluidd) by [Fluidd Crew](https://github.com/fluidd-core)
+
+<br />
+
+## Installation
+
+- Make sure you have followed this [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
+
+- In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Moonraker and Nginx`:
+
+  <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
+
+<br />
