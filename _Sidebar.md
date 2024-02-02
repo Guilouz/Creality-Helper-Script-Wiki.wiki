@@ -20,7 +20,7 @@
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation">Helper Script Installation</a></li>
         <li><b>INSTALL MENU</b></a></li>
         <ul>
-            <li>Moonraker and Nginx</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-and-Nginx">Moonraker and Nginx</a></li>
             <li>Fluidd</li>
             <li>Mainsail</li>
             <li>Supervisor Lite</li>
