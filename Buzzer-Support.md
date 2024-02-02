@@ -28,9 +28,11 @@ This allows to use the buzzer integrated into the motherboard to play a sound du
   ```
   [gcode_macro END_PRINT]
   gcode:
+    Qmode_exit
+    EXCLUDE_OBJECT_RESET
     PRINT_PREPARE_CLEAR
     M220 S100
-    M204 S500
+    SET_VELOCITY_LIMIT ACCEL=5000 ACCEL_TO_DECEL=2500
     TURN_OFF_HEATERS
     M107 P1
     M107 P2
