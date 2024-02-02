@@ -2,8 +2,6 @@ Klipper Adaptive Meshing & Purging is an extension that allows you to generate a
 
 Since the mesh area will be smaller, the mesh can be much more dense. Imagine making a 3x3 mesh, but the size of a [3DBenchy](https://www.3dbenchy.com/)!
 
-KAMP also works if prints are started directly through the printer screen by checking the `Calibration` box before starting printing.
-
 More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive-Meshing-Purging)
 
 <br />
