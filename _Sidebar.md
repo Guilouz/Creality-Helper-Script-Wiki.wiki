@@ -1,4 +1,4 @@
-<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Home/logo.png">
+<img src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Home/logo_v2.png">
 
 <b>
 <h2>Informations</h2>
