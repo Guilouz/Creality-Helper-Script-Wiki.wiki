@@ -22,7 +22,7 @@ You can easily restore current Firmware to a previous Firmware.
 ## Restoration
 
 > [!NOTE]
-> This can also be done from [Installation Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Installation-Helper-Script) in the `[Tools] Menu`.
+> This can also be done from [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) in the `[Tools] Menu`.
 
 - Insert USB drive in your computer.
 
