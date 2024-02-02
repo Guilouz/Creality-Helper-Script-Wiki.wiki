@@ -2,6 +2,11 @@ This allows to trigger the back fan depending on the chamber temperature and the
 
 <br />
 
+> [!NOTE]
+> **This procedure must be repeated after restoring the printer to factory settings.**
+
+<br />
+
 ## Installation
 
 - Make sure you have followed this [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
