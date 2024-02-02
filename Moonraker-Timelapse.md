@@ -1,6 +1,6 @@
-You can use official Timelapse functionalities.
+This allows you to use official Moonraker Timelapse features and install a version compatible with the K1 series.
 
-This process installs a version of Timelapse compatible with K1 Series.
+More info about Moonraker Timelapse here: [Github](https://github.com/mainsail-crew/moonraker-timelapse)
 
 <br />
 
@@ -29,9 +29,5 @@ This process installs a version of Timelapse compatible with K1 Series.
     <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Use-Timelapse/Fluidd_Timelapse.png">
 
 - Your Slicer must be configured too, see this to configure it: [Github](https://github.com/mainsail-crew/moonraker-timelapse/blob/main/docs/configuration.md#slicer-setup)
-
-<br />
-
-More info about Moonraker Timelapse here: [Github](https://github.com/mainsail-crew/moonraker-timelapse)
 
 <br />
