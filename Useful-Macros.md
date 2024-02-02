@@ -1,4 +1,4 @@
-Here you can fin useful macros can be used. Copy them in `gcode_macro.cfg` file.
+This allows to install useful macros.
 
 <br />
 
