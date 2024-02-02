@@ -6,8 +6,8 @@ Moonraker is a Python 3 based web server that exposes APIs with which client app
 
 Note that Moonraker does not come bundled with a client, you will need to install one. The following clients are currently available:
 
-- [Mainsail](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mainsail) by [Mainsail Crew](https://github.com/mainsail-crew)
 - [Fluidd](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fluidd) by [Fluidd Crew](https://github.com/fluidd-core)
+- [Mainsail](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mainsail) by [Mainsail Crew](https://github.com/mainsail-crew)
 
 <br />
 
