@@ -21,8 +21,8 @@
         <li><b>INSTALL MENU</b></a></li>
         <ul>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-and-Nginx">Moonraker and Nginx</a></li>
-            <li>Fluidd</li>
-            <li>Mainsail</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fluidd">Fluidd</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mainsail">Mainsail</a></li>
             <li>Supervisor Lite</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware">Entware</a></li>
             <li>Klipper Gcode Shell Command</li>
