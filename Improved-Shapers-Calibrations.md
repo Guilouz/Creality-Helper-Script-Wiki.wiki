@@ -1,9 +1,13 @@
-After finding, Creality blocked the Input Shaper results on the 'ei' shaper via a macro in latest firmwares.
+This allows to install many macros to calculate Input Shaper, perform different analyzes on vibrations and belts and restore all shapers.
 
-This therefore means that regardless of the measured resonances, the 'ei' shaper will always be selected.
+<br />
 
-Moreover the resonances of the X axis are never measured.
-The resonance test is performed on the Y axis and the same result is also applied to the X axis.
+Creality has blocked the Input Shaper results on the 'ei' shaper with `AUTOTUNE_SHAPERS` macro in latest firmwares.
+
+This means that the 'ei' shaper will always be selected by default.
+
+Furthermore, the resonances of the X axis are never measured.
+The resonance test is performed on the Y axis and the same result is also applied on the X axis.
 
 <br />
 
@@ -12,40 +16,16 @@ The resonance test is performed on the Y axis and the same result is also applie
 
 <br />
 
-## Explanations
+## Installation
 
-Here are the tests that demonstrate this:
-
-- Running `SHAPER_CALIBRATE AXIS=X` command, this is the result:
-
-  <img width="800" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_01.png">
-
-- And result for X axis have been saved in `printer.cfg` file:
-
-  <img width="693" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_02.png">
-
-- Now running `SHAPER_CALIBRATE AXIS=Y` command, this is the result:
-
-  <img width="1000" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_03.png">
-
-- We see here that the result of the Y axis is also applied to the X axis and result have been saved in `printer.cfg` file:
-
-  <img width="679" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Improve-Input-Shaper/IS_04.png">
-
-- The X axis shaper measured just before was overwritten by the value measured on Y axis.
-
-<br />
-
-## How to fix that
+> [!NOTE]
+> You can't install `Improved Shapers Calibrations` if you already have installed `Guppy Screen` because it already has these features.
 
 - Make sure you have followed this [Helper Script Installation](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) section before.
 
 - In the script, enter in `[Install] Menu` by typing `1` and validate with `Enter` and install `Improved Shapers Calibrations`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
-
-> [!NOTE]
-> You can't install `Improved Shapers Calibrations` if you already have installed `Guppy Screen` because it already has these features.
 
 <br />
 
