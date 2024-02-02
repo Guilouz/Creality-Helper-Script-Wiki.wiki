@@ -25,7 +25,7 @@
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mainsail">Mainsail</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Supervisor-Lite">Supervisor Lite</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware">Entware</a></li>
-            <li>Klipper Gcode Shell Command</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Gcode-Shell-Command">Klipper Gcode Shell Command</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Hostname-Service">Hostname Service</a></li>
             <li>Host Controls Support</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging">Klipper Adaptive Meshing & Purging</a></li>
