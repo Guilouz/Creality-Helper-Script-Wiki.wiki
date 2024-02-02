@@ -69,7 +69,7 @@
 
 <h2>Improvements</h2>
 <ul>
-    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Fans-Control">Improve Fans Control</a></li>
+    <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improve-Hotend-Cooling">Improve Hotend Cooling</a></li>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fix-printing-Gcode-from-folder">Fix printing Gcode from folder</a></li>
     <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Calibrate-Extruder">Calibrate Extruder</a></li>
 </ul>
