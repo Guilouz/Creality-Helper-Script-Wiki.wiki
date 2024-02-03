@@ -1,3 +1,9 @@
+**03/02/2024**
+- Updated script to v4.4.1:
+  - Updated `Guppy Screen` installer and uninstaller to support new TMC metrics graphs. Please uninstall and reinstall it.
+  - Updated files for `Improved Shapers Calibrations`. Please uninstall and reinstall it.
+  - Fixed typo for `Useful Macros`.
+
 **31/01/2024**
 - Updated script to v4.4.0:
   - Added possibility to clear logs files in `Tools Menu`.
@@ -13,7 +19,7 @@
 - Updated script to v4.3.8:
   - Script now detects if printer is K1, K1C or K1 Max and blocks some features not compatible for the KE series (Thanks to [destinal](https://www.reddit.com/user/destinal/)).
   - Added pyserial-asyncio package to Moonraker installer to support `[wled]` function (thanks to [lokiagent](https://github.com/Guilouz/Creality-K1-and-K1-Max/issues?q=is%3Aissue+author%3Alokiagent)).
-  - Added `WARMUP` macro for `Usefull Macros` function (Thanks to BootyCall Jones and sozkara from [D3vil Design Discord](https://discord.gg/d3vil-design)).
+  - Added `WARMUP` macro for `Useful Macros` function (Thanks to BootyCall Jones and sozkara from [D3vil Design Discord](https://discord.gg/d3vil-design)).
 
 **28/01/2024 #2**
 - Updated script to v4.3.6 to add more checks for auto-update.
