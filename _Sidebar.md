@@ -40,7 +40,7 @@
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control">Camera Settings Control</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/OctoEverywhere">OctoEverywhere</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Obico">Obico</a></li>
-            <li>Mobileraker Companion</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Mobileraker-Companion">Mobileraker Companion</a></li>
         </ul>
         <li><b>BACKUP & RESTORE MENU</b></li>
         <ul>
