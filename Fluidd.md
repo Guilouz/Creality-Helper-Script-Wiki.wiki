@@ -1,4 +1,4 @@
-This allows to install Fluidd.
+This allows to install official and latest build of Fluidd.
 
 Fluidd is a free and open-source Klipper web interface for managing your 3d printer.
 
