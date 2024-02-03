@@ -1,4 +1,4 @@
-This allows to install Moonraker and Nginx.
+This allows to install official and latest build of Moonraker and Nginx.
 
 Moonraker is a Python 3 based web server that exposes APIs with which client applications may use to interact with Klipper firmware.
 
