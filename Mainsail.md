@@ -1,4 +1,4 @@
-This allows to install Mainsail.
+This allows to install official and latest build of Mainsail.
 
 Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.
 
