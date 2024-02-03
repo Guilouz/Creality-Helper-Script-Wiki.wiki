@@ -23,7 +23,7 @@ More info about Mobileraker: [Here](https://mobileraker.com/)
 
 ## Download Mobileraker
 
-<a href="https://play.google.com/store/apps/details?id=com.mobileraker.android"><img width="400" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/Mobileraker_Google_Play.png"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://play.google.com/store/apps/details?id=com.mobileraker.android"><img width="400" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/Mobileraker_Google_Play.png"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://apps.apple.com/us/app/mobileraker/id1581451248"><img width="400" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/Mobileraker_App_Store.png"></a>
 
 <br />
