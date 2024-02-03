@@ -15,7 +15,7 @@ This allows to use Reboot and Shutdown buttons on Fluidd or Mainsail. By default
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
-- Once installed you can restart and stop host on Web Interfaces:
+- Once installed you can restart and stop host on Web interfaces:
 
   | Fluidd   | Mainsail                           |
   | :---------: | :----------------------------------: |
