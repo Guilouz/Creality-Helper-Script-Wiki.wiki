@@ -1,5 +1,7 @@
 Obico is a Moonraker plugin that allows you to monitor and control your 3D printer from anywhere.
 
+More info about Obico: [Here](https://www.obico.io/)
+
 <br />
 
 > [!NOTE]
