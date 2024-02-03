@@ -27,7 +27,7 @@
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Entware">Entware</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Gcode-Shell-Command">Klipper Gcode Shell Command</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Hostname-Service">Hostname Service</a></li>
-            <li>Host Controls Support</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Host-Controls-Support">Host Controls Support</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Klipper-Adaptive-Meshing-&-Purging">Klipper Adaptive Meshing & Purging</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Buzzer-Support">Buzzer Support</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Nozzle-Cleaning-Fan-Control">Nozzle Cleaning Fan Control</a></li>
