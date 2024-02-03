@@ -2,6 +2,8 @@ Mobileraker Companion allows to push notification for Klipper using Moonraker fo
 
 More info about Mobileraker Companion: [Here](https://github.com/Clon1998/mobileraker_companion)
 
+More info about Mobileraker: [Here](https://mobileraker.com/)
+
 <br />
 
 > [!NOTE]
