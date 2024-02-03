@@ -38,8 +38,8 @@
             <li>Screws Tilt Adjust Support</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse">Moonraker Timelapse</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control">Camera Settings Control</a></li>
-            <li>OctoEverywhere</li>
-            <li>Obico</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/OctoEverywhere">OctoEverywhere</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Obico">Obico</a></li>
             <li>Mobileraker Companion</li>
         </ul>
         <li><b>BACKUP & RESTORE MENU</b></li>
