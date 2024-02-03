@@ -100,8 +100,8 @@ This menu allows you to install various useful features:
 - **`Improved Shapers Calibrations`**
   - Allows to calibrate Input Shaper, Belts Tension and Generate Graphs.
 
-- **`Usefull Macros`**
-  - Allows to install usefull macros like Bed Leveling and PID.
+- **`Useful Macros`**
+  - Allows to install useful macros like Bed Leveling and PID.
 
 - **`Save Z-Offset Macros`**
   - Allows the Z-Offset to be automatically saved and loaded.
