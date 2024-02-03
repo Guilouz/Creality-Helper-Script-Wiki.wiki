@@ -1,5 +1,7 @@
 Cloud empower your Klipper printers with free, private, and unlimited remote access to your full web control portal from anywhere!
 
+More info about OctoEverywhere: [Here](https://octoeverywhere.com/)
+
 <br />
 
 > [!NOTE]
