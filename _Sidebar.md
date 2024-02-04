@@ -34,7 +34,7 @@
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Fans-Control-Macros">Fans Control Macros</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Improved-Shapers-Calibrations">Improved Shapers Calibrations</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Useful-Macros">Useful Macros</a></li>
-            <li>Save Z-Offset Macros</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Save-Z%E2%80%90Offset-Macros">Save Z-Offset Macros</a></li>
             <li>Screws Tilt Adjust Support</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Moonraker-Timelapse">Moonraker Timelapse</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Camera-Settings-Control">Camera Settings Control</a></li>
