@@ -103,7 +103,7 @@ More info about Mobileraker: [Here](https://mobileraker.com/)
 
 - Then, click on `SAVE & RESTART` button in the top right corner.
 
-- You can now use command in this format where you want to send push notifications:
+- You can now use command in this format where you want in your macros to send push notifications:
 
   ```
   MR_NOTIFY TITLE="your_title" MESSAGE="your_message"
