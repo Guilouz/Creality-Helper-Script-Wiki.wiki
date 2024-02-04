@@ -23,4 +23,7 @@ The best way to reset the printer to its factory settings is to use the reset fu
 
 - Your printer restart with the settings reset to default.
 
+> [!NOTE]
+> **After a factory reset, all items that have already been installed with [Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) must be reinstalled.**
+
 <br />
