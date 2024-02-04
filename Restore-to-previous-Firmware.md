@@ -49,4 +49,7 @@ You can easily restore current Firmware to a previous Firmware.
 
 - Then, follow this [Reset Factory Settings](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Reset-Factory-Settings) section to restore default settings.
 
+> [!NOTE]
+> **After a factory reset, all items that have already been installed with [Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) must be reinstalled.**
+
 <br />
