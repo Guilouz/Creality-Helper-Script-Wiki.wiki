@@ -10,9 +10,13 @@ This allows Z-Offset to be automatically saved and loaded.
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
-- Once installed, 
+- Once installed, you do not need to save the Z-Offset after adjustment:
 
-- Every time you use the Z-offset function, it will be saved automatically in the variables.cfg file and loaded at Klipper startup:
+  | Fluidd   | Mainsail   |
+  | :---------: | :---------: |
+  |  <img width="450" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Save-Z-Offset-Macros/Fluidd_01.png">  |  <img width="450" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Save-Z-Offset-Macros/Mainsail_01.png">  |
+
+- Each time you use the Z-Offset function, it will be automatically saved in the variables.cfg file and loaded when Klipper starts:
 
   | Fluidd   | Mainsail   |
   | :---------: | :---------: |
