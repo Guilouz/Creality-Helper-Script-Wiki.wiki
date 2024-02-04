@@ -76,4 +76,58 @@ More info about Mobileraker: [Here](https://mobileraker.com/)
 
   <img width="350" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/10.png">
 
+- Mobileraker can send push notifications when your printer is in the following state: `Standby`,`Printing`,`Paused`,`Canceled`,`Complete` and `Error`
+
+<br />
+
+## Use Push Notification in macros
+
+-  Open `gcode_macro.cfg` file:
+
+   - On original Fluidd Web Interface go to `Configuration` icon on the left side.
+   - On original Mainsail Web Interface go to `Machine` tab on the left side.
+
+- And add this macro:
+
+  ```
+  [gcode_macro MR_NOTIFY]
+  description: Allows to send custom notifications via Mobileraker without using the M117 command
+  gcode:
+    {% set msg = "MR_NOTIFY:" ~ (params.TITLE ~ "|" if 'TITLE' in params|upper else "") ~ params.MESSAGE %}
+    {% if 'MESSAGE' in params|upper %}
+      { action_respond_info(msg) }
+    {% else %}
+      { action_raise_error('Must provide MESSAGE parameter') }
+    {% endif %}
+  ```
+
+- Then, click on `SAVE & RESTART` button in the top right corner.
+
+- You can now use command in this format where you want to send push notifications:
+
+  ```
+  MR_NOTIFY TITLE="your_title" MESSAGE="your_message"
+  ```
+
+- When crafting your custom notification's title or message, you have the flexibility to incorporate placeholders that will be dynamically replaced by the Mobileraker Companion. These placeholders allow you to convey specific information relevant to the notification.
+
+  **Example Usage**: `MR_NOTIFY TITLE="I am $printer_name" MESSAGE="$file is currently printing!"`
+
+- Below is a list of available placeholders and their corresponding replacements:
+
+
+| Placeholder Key       | Description                                                                                                                                                      | Condition                                                                  |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- |
+| `$printer_name`       | The name of the printer set in Mobileraker app                                                                                                                   | Can always be used                                                         |
+| `$file`               | The file that is currently printing                                                                                                                              | Only available while the printer is in state printing, paused or completed |
+| `$eta`                | The eta of the current print job in the timezone defined through the config file. Date-Format corresponds to the provided `eta_format` in the config             | Only available during printing or paused                                   |
+| `$a_eta`              | In contrast to `$eta`, the adaptive eta returns the eta timestamp if the print ends on the current day, else it returns the date timestamp as the normal eta     | Only available during printing or paused                                   |
+| `$remaining_avg`      | The avg remaining time for the current print job. Combining all availables sources for the remaining time (File-Position, Filament, Slicer) (Format: days HH:MM) | Only available during printing or paused                                   |
+| `$remaining_file`     | The remaining time for the current print job using the File-Position as source (Format: days HH:MM)                                                              | Only available during printing or paused                                   |
+| `$remaining_filament` | The remaining time for the current print job using the total and used filament as source (Format: days HH:MM)                                                    | Only available during printing or paused                                   |
+| `$remaining_slicer`   | The remaining time for the current print job using the Slicer data as source (Format: days HH:MM)                                                                | Only available during printing or paused                                   |
+| `$progress`           | The printing progress (0-100)                                                                                                                                    | Only available during printing or paused                                   |
+| `$cur_layer`          | The current layer                                                                                                                                                | Only available during printing or paused                                   |
+| `$max_layer`          | The maximum layer of the file that is currently beeing printed                                                                                                   | Only available during printing or paused                                   |
+
 <br />
