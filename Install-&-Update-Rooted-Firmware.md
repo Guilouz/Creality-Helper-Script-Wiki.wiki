@@ -44,6 +44,8 @@ This guide explain how to install firmware and enable Root access.
 
 - Perfom a new Self Check on the new firmware by going to `Settings` -> `Self-check`.
 
+> [!NOTE]
+> **After a factory reset, all items that have already been installed with [Helper Script](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Helper-Script-Installation) must be reinstalled.**
 
 <br />
 
