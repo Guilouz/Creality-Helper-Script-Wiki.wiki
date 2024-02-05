@@ -55,7 +55,7 @@
         </ul>
         <li><b>TOOLS MENU</b></li>
         <ul>
-            <li>Prevent/Allow updating Klipper configuration files</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Prevent-&-Allow-updating-Klipper-configuration-files">Prevent/Allow updating Klipper configuration files</a></li>
             <li>Restore a previous firmware</li>
         </ul>
 </ul>
