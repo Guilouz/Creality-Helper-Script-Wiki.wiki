@@ -1,3 +1,6 @@
+**05/02/2024**
+- Updated Wiki with the description of each Helper Script feature.
+
 **03/02/2024**
 - Updated script to v4.4.1:
   - Updated `Guppy Screen` installer and uninstaller to support new TMC metrics graphs. Please uninstall and reinstall it.
