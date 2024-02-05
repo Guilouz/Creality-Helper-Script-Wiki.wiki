@@ -43,7 +43,7 @@ You can easily restore current Firmware to a previous Firmware.
   /etc/ota_bin/local_ota_update.sh /tmp/udisk/sda1/*.img
   ```
 
-- You should then see the progress status as you go in the console.
+- You should see the progress status in the console.
 
 - When the process is complete, if it says it's successful, just turn off the printer and turn it back on to boot into the new firmware.
 
