@@ -24,4 +24,6 @@ Note that Moonraker does not come bundled with a client, you will need to instal
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
+- Once installed you can update Moonraker with Update Manager in Fluidd or Mainsail Web interface when a new update is available.
+
 <br />
