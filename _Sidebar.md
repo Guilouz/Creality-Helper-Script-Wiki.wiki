@@ -49,7 +49,7 @@
         <li><b>CUSTOMIZE MENU</b></li>
         <ul>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Custom-Boot-Display">Custom Boot Display</a></li>
-            <li>Remove/Restore Creality Web Interface</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Remove-Restore-Creality-Web-Interface">Remove/Restore Creality Web Interface</a></li>
             <li>Guppy Screen</li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Creality-Dynamic-Logos-for-Fluidd">Creality Dynamic Logos for Fluidd</a></li>
         </ul>
