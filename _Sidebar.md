@@ -44,12 +44,12 @@
         </ul>
         <li><b>BACKUP & RESTORE MENU</b></li>
         <ul>
-            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Backup-&-Restore-Klipper-configuration-files">Backup/Restore Klipper configuration files</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Backup-&-Restore-Klipper-configuration-files">Backup & Restore Klipper configuration files</a></li>
         </ul>
         <li><b>CUSTOMIZE MENU</b></li>
         <ul>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Custom-Boot-Display">Custom Boot Display</a></li>
-            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Remove-&-Restore-Creality-Web-Interface">Remove/Restore Creality Web Interface</a></li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Remove-&-Restore-Creality-Web-Interface">Remove & Restore Creality Web Interface</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Guppy-Screen">Guppy Screen</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Creality-Dynamic-Logos-for-Fluidd">Creality Dynamic Logos for Fluidd</a></li>
         </ul>
