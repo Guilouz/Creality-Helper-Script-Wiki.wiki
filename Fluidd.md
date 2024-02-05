@@ -21,4 +21,7 @@ Fluidd is a free and open-source Klipper web interface for managing your 3d prin
 
   <img width="2500" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Access-to-Web-Interface/Fluidd_Web_Interface.png">
 
+> [!NOTE]
+> You can update Fluidd with Update Manager when a new version is available.
+
 <br />
