@@ -35,7 +35,7 @@ You can easily restore current Firmware to a previous Firmware.
 
 - Turn on the printer.
 
-- When your are on home screen, plug USB drive on the front of the printer.
+- When you are on home screen, plug USB drive on the front of the printer.
 
 - Connect over SSH to the printer (Guide is available [here](https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/SSH-Connection)) and run this command:
 
