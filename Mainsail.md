@@ -21,4 +21,7 @@ Mainsail is the popular web interface for managing and controlling 3D printers w
 
   <img width="2500" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Access-to-Web-Interface/Mainsail_Web_Interface.png">
 
+> [!NOTE]
+> You can update Mainsail with Update Manager when a new version is available.
+
 <br />
