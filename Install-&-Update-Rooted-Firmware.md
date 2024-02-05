@@ -32,7 +32,7 @@ This guide explain how to install firmware and enable Root access.
 
 - Turn on the printer.
 
-- When your are on home screen, plug USB drive on the front of the printer.
+- When you are on home screen, plug USB drive on the front of the printer.
 
 - A popup should appear indicating the presence of a new update.
 
