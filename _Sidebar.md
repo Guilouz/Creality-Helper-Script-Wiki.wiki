@@ -89,6 +89,7 @@
 <h2>STL Files</h2>
 <ul>
     <li><a href="https://www.printables.com/@Guilouz/models" target="_blank">Printables (Guilouz)</a></li>
+    <li><a href="https://makerworld.com/en/u/3879767814" target="_blank">Makerworld (Guilouz)</a></li>
     <li><a href="https://www.printables.com/fr/@Henlor_358992/models" target="_blank">Printables (Henlor)</a></li>
 </ul>
 <br />
