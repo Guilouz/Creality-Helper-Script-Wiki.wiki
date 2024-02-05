@@ -50,7 +50,7 @@
         <ul>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Custom-Boot-Display">Custom Boot Display</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Remove-&-Restore-Creality-Web-Interface">Remove/Restore Creality Web Interface</a></li>
-            <li>Guppy Screen</li>
+            <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Guppy-Screen">Guppy Screen</a></li>
             <li><a href="https://github.com/Guilouz/Creality-K1-and-K1-Max/wiki/Creality-Dynamic-Logos-for-Fluidd">Creality Dynamic Logos for Fluidd</a></li>
         </ul>
         <li><b>TOOLS MENU</b></li>
