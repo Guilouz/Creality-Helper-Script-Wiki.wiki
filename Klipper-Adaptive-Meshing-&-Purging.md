@@ -19,6 +19,9 @@ More info about KAMP here: [Github](https://github.com/kyleisah/Klipper-Adaptive
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Install_Menu.png">
 
+> [!NOTE]
+> You can update KAMP with Update Manager when a new version is available.
+
 <br />
 
 ## Configuration
