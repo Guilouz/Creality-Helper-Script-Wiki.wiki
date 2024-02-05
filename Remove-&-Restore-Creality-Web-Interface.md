@@ -13,7 +13,7 @@ This allows to remove Creality Web interface and replace it with Fluidd or Mains
 
 ## Remove Creality Web interface
 
-- In the script, enter in `[Customize] Menu` by typing `3` and validate with `Enter` and install `Remove Creality Web Interface`:
+- In the script, enter in `[Customize] Menu` by typing `3` and validate with `Enter` and select `Remove Creality Web Interface`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Customize_Menu.png">
 
@@ -33,7 +33,7 @@ This allows to remove Creality Web interface and replace it with Fluidd or Mains
 
 ## Restore Creality Web interface
 
-- In the script, enter in `[Customize] Menu` by typing `3` and validate with `Enter` and install `Restore Creality Web Interface`:
+- In the script, enter in `[Customize] Menu` by typing `3` and validate with `Enter` and select `Restore Creality Web Interface`:
 
   <img width="900" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Installation-Helper-Script/Customize_Menu.png">
 
