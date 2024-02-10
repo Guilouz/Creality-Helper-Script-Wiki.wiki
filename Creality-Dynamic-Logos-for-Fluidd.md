@@ -3,7 +3,7 @@ This allows to have the dynamic Creality logos on the Fluidd Web interface.
 <br />
 
 > [!NOTE]
-> **This procedure must be repeated after restoring the printer to factory settings.**
+> **This procedure must be repeated after restoring the printer to factory settings or if Fluidd is updated.**
 
 <br />
 
