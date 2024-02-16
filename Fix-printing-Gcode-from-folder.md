@@ -20,7 +20,7 @@ This returns **_code:"key514", "msg":"Malformed command args..._** error.
   ```
  
   ```
-  wget --no-check-certificate https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/files/fixes/gcode.py
+  wget --no-check-certificate https://raw.githubusercontent.com/Guilouz/Creality-K1-and-K1-Max/main/Scripts/files/fixes/gcode.py -P /usr/share/klipper/klippy/gcode.py
   ```
 
   ```
