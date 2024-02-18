@@ -34,7 +34,7 @@ More info about Mobileraker: [Here](https://mobileraker.com/)
 
   <img width="350" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/01.png">
 
-- Then, click on `Advanced`:
+- Then, click on `Simple`:
 
   <img width="350" src="https://github.com/Guilouz/Creality-K1-and-K1-Max/blob/main/images/Mobileraker-Companion/02.png">
 
