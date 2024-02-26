@@ -1,3 +1,6 @@
+**27/02/2024**
+- Updated script to v4.4.2 to fix Entware Bus error. Please remove and reinstall Entware. Thanks to destinal for mirror on openk1.org
+
 **05/02/2024**
 - Updated Wiki with the description of each Helper Script feature.
 
