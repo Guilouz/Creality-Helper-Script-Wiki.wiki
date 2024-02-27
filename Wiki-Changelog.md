@@ -1,7 +1,7 @@
 **27/02/2024**
 - Updated script to v4.4.2:
-  - Fix Entware Bus error. Please remove and reinstall Entware. Thanks to destinal for mirror on openk1.org.
-  - Updated Mobileraker Companion installer and uninstaller for new version.
+  - Fix `Entware` installer for Bus error. Please remove and reinstall Entware. Thanks to destinal for mirror on openk1.org.
+  - Updated `Mobileraker Companion` installer and uninstaller for new version.
 
 **05/02/2024**
 - Updated Wiki with the description of each Helper Script feature.
